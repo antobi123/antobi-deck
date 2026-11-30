@@ -968,6 +968,11 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
         <p class="rnote">曲名を公開している局で流れた曲を、新しい順に100曲まで残します。左の ☆ をタップすると ★ になり、★ の曲は消えずに残ります。ラジオを聴きながら LIST を長押しすると、いま流れている曲が ★ になります。「コピー」で曲名をコピー、「検索」で YouTube を開きます。</p>
       </section>
       <section data-tab="app">
+        <h3>デッキの名前</h3>
+        <div class="avrow"><input type="text" id="brandName" maxlength="10" placeholder="ANTOBi" aria-label="デッキの名前"><button class="pbtn" id="brandReset" type="button">元に戻す</button></div>
+        <p class="rnote">上のまん中の銀色のエンブレムと、オープニング演出に出る名前（はじめは ANTOBi）。10文字まで。自分の名前やニックネームにすると、自分だけのデッキになります。</p>
+      </section>
+      <section data-tab="app">
         <h3>今日の音楽</h3>
         <div id="statsView"></div>
         <p class="rnote">聴いた時間・曲数・平均テンポを1週間分記録します。毎日21時には、その日の記録が1段目に流れます。</p>
@@ -1027,7 +1032,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
             <dt>サウンド</dt><dd>イコライザー・クロスフェード・音量をそろえる・ブースト・操作音・自動で再開</dd>
             <dt>時計・電力・タイマー</dt><dd>時計の表示（24時間／12時間）・時報・省電力モード・電池が少ないときの自動省電力・おやすみモード・目覚まし（それぞれ流すラジオ局も選べる）</dd>
             <dt>ディマー・OP演出</dt><dd>夜のディマー・オープニング演出</dd>
-            <dt>その他</dt><dd>今日の音楽・ラジオの通信量・友達に教える・設定のバックアップ・更新のお知らせ</dd>
+            <dt>その他</dt><dd>デッキの名前・今日の音楽・ラジオの通信量・友達に教える・設定のバックアップ・更新のお知らせ</dd>
             <dt>使い方</dt><dd>このページ。開くと最初に左端の「ホーム画面に追加」が出ます。そこにアプリとして使う手順（インストール）、「はじめに」に「はじめての案内をもう一度見る」</dd>
           </dl>
         </div>
@@ -1174,6 +1179,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
             <dt>ラジオの通信量</dt><dd>今日と今月、ラジオで使った通信量の目安。聴いた時間から 128kbps として計算します（1時間でおよそ 58MB）。「うち電波」は Android でモバイル回線（ギガ）を使っていた分。日付・月が変わると 0 から数え直します<br><small>DISC の曲はスマホの中にあるので、通信量はかかりません</small></dd>
             <dt>今日の音楽</dt><dd>今日聴いた時間・曲数・平均テンポ（BPM）と、1週間分の棒グラフ。毎日21時に、その日の記録が1段目に流れます（その日に1分以上聴いたとき）</dd>
             <dt>設定のバックアップ</dt><dd>「設定を書き出す」で、ラジオのプリセット・表示や音の設定・聴いた曲の履歴を1つのファイルに保存。「設定を読み込む」で元に戻せます。機種変更のときや、友達に同じ設定を渡すときに。入れた曲は含まれません。いまの設定を最初に戻したいだけなら、各タブの一番下の「このタブを最初の設定に戻す」が手軽です</dd>
+            <dt>デッキの名前</dt><dd>上のまん中の銀色のエンブレムと、オープニング演出に出る名前を変えられます（10文字まで。はじめは ANTOBi）。「元に戻す」で ANTOBi に戻ります</dd>
             <dt>友達に教える</dt><dd>「友達に教える」でスマホの共有メニューが開き、LINE やメールでアプリのURLを送れます。「URLをコピー」で貼り付け用にも。送られるのはURLだけです</dd>
             <dt>メモ</dt><dd>入れた曲はこの端末の中だけで再生され、どこにも送信されません</dd>
             <dt>新しいバージョン</dt><dd>アプリが更新されると、画面の上に「新しいバージョンがあります」と出ます。「更新する」を押すと最新版になり、聴いていた曲（止まった所から）やラジオの局がそのまま続けて流れます。スマホによっては音を出す前にタップが必要で、そのときは1段目に「画面をタップすると続きから再生」と出ます</dd>
@@ -1199,7 +1205,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
           <h3>ディマー・OP演出（⚙「ディマー・OP演出」）</h3>
           <dl class="help">
             <dt>夜のディマー</dt><dd>はじめは OFF。AUTO にすると日没〜日の出の間、ディスプレイとキー照明が少し暗くなります（車のライト連動の減光のように）。「いつも暗め」「OFF」も選べます。キー照明を ILLUMI の AUTO にしておくと、夜は赤い光が暗めに灯って、さらに目にやさしくなります。日没・日の出の時刻は季節に合わせて変わります</dd>
-            <dt>オープニング演出</dt><dd>はじめから ON。アプリを開いたときに起動演出（約3秒）が出ます。タップで飛ばせます。ON を押すと、その場でもう一度見られます。画面の演出に合わせて、キーが左から順に光り、キー下の線が伸び、左右の楕円のリングが光って、最後に2回フラッシュします</dd>
+            <dt>オープニング演出</dt><dd>はじめから ON。アプリを開いたときに起動演出（約3秒）が出ます。出てくる名前は ⚙「その他」の「デッキの名前」で変えられます。タップで飛ばせます。ON を押すと、その場でもう一度見られます。画面の演出に合わせて、キーが左から順に光り、キー下の線が伸び、左右の楕円のリングが光って、最後に2回フラッシュします</dd>
           </dl>
         </div>
         <div class="hpage" data-h="lock" hidden>
@@ -4414,7 +4420,7 @@ $('#bkFile').addEventListener('change', async e => {
 });
 
 /* ---------------- a new version is out ---------------- */
-const APP_VER = '20261130133051';                                 // stamped by build.ps1
+const APP_VER = '20261130140319';                                 // stamped by build.ps1
 const updBar = document.createElement('div'); updBar.id = 'updBar'; updBar.hidden = true;
 updBar.innerHTML = '新しいバージョンがあります <button id="updBtn">更新する</button><button id="updLater" aria-label="あとで">×</button>';
 document.body.appendChild(updBar);
@@ -4894,11 +4900,23 @@ renderMine();
 var bootOn = store.get('boot2', true) !== false,   // on unless you turned it off
     bootT = bootOn ? 0 : 99, bootStart = performance.now();   // timed by the clock, so it takes 3 s on any phone
 const BOOT_LEN = 3.2;
+/* デッキの名前: the name on the silver emblem at the top and in the opening (ANTOBi unless changed in ⚙「その他」) */
+var brand = String(store.get('brand', 'ANTOBi') || 'ANTOBi').slice(0, 10);
+function setBrand(v, announce){
+  brand = String(v || '').trim().slice(0, 10) || 'ANTOBi'; store.set('brand', brand);
+  const ch = $('.badge .chrome'); ch.textContent = brand; ch.style.fontSize = brand.length > 7 ? Math.max(8, Math.floor(13*7/brand.length)) + 'px' : '';
+  const inp = $('#brandName'); if(inp && document.activeElement !== inp) inp.value = brand === 'ANTOBi' ? '' : brand;
+  bootPx = null; if(announce) flash('NAME  ' + brand, 1200);
+}
+$('#brandName').addEventListener('change', e => setBrand(e.target.value, true));
+$('#brandReset').addEventListener('click', () => { $('#brandName').value = ''; setBrand('', true); });
 const bootTxt = document.createElement('canvas'); bootTxt.width = VB_C; bootTxt.height = VB_R;
 function bootText(){                                       // the words, drawn once at the matrix's own resolution
   const x = bootTxt.getContext('2d'); x.clearRect(0, 0, VB_C, VB_R);
   x.textAlign = 'center'; x.textBaseline = 'middle';
-  x.fillStyle = '#f00'; x.font = '900 19px "Arial Black", Arial, sans-serif'; x.fillText('ANTOBi', VB_C/2, 17);
+  x.fillStyle = '#f00'; x.font = '900 19px "Arial Black", Arial, sans-serif';
+  const bw = x.measureText(brand).width; if(bw > 124) x.font = `900 ${Math.max(9, Math.floor(19*124/bw))}px "Arial Black", Arial, sans-serif`;   // a long name gets smaller letters
+  x.fillText(brand, VB_C/2, 17);
   // the model name in a real 5x7 dot font, so every letter stays readable on the matrix
   const F57 = { A: ['01110','10001','10001','11111','10001','10001','10001'], T: ['11111','00100','00100','00100','00100','00100','00100'],
     B: ['11110','10001','10001','11110','10001','10001','11110'], '-': ['00000','00000','00000','11111','00000','00000','00000'],
@@ -4909,7 +4927,8 @@ function bootText(){                                       // the words, drawn o
   [...word].forEach((c, k) => F57[c].forEach((row, r) => { for(let b=0;b<5;b++) if(row[b] === '1') x.fillRect(x0 + k*6 + b, 30 + r, 1, 1); }));
   return x.getImageData(0, 0, VB_C, VB_R).data;
 }
-let bootPx = null;
+var bootPx = null;
+setBrand(brand, false);
 function drawBoot(dt){
   bootT = (performance.now() - bootStart)/1000;
   if(!bootPx) bootPx = bootText();
