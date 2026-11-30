@@ -286,10 +286,10 @@ button:focus-visible{outline:2px solid var(--illum); outline-offset:2px}
 
 #plist .bt{flex:none; min-width:30px; text-align:right; font:12px/1 var(--font-seg); color:var(--illum); font-variant-numeric:tabular-nums; opacity:.85}
 .avrow{display:flex; gap:6px; flex-wrap:wrap; margin:6px 0}
-.psearch{position:relative; padding:0 14px 10px}
+.psearch{position:relative; flex:1; min-width:0; margin:0 10px 0 14px}
 #setSearch{width:100%; box-sizing:border-box; background:#0c0d11; color:var(--fg); border:1px solid var(--line); border-radius:999px; padding:8px 14px; font:13px var(--font-ui)}
 #setSearch:focus{outline:none; border-color:var(--illum); box-shadow:0 0 8px var(--illumglow)}
-#setResults{position:absolute; left:14px; right:14px; top:calc(100% - 6px); z-index:6; background:#14151a; border:1px solid var(--line); border-radius:10px; max-height:280px; overflow:auto; box-shadow:0 10px 24px rgba(0,0,0,.6)}
+#setResults{position:absolute; left:0; right:0; min-width:260px; top:calc(100% + 6px); z-index:6; background:#14151a; border:1px solid var(--line); border-radius:10px; max-height:280px; overflow:auto; box-shadow:0 10px 24px rgba(0,0,0,.6)}
 #setResults .sr{display:flex; justify-content:space-between; gap:10px; width:100%; text-align:left; padding:10px 14px; border:0; border-bottom:1px solid var(--line); background:none; color:var(--fg); font:13px var(--font-ui); cursor:pointer}
 #setResults .sr:hover, #setResults .sr:focus-visible{background:#1d1f26}
 #setResults .sr small{color:var(--muted); flex:none}
@@ -321,7 +321,7 @@ button:focus-visible{outline:2px solid var(--illum); outline-offset:2px}
   -webkit-user-select:text; user-select:text}
 .panel{width:100%; max-width:720px; background:var(--panel); border:1px solid var(--line); border-radius:16px; overflow:auto; -webkit-overflow-scrolling:touch; display:flex; flex-direction:column}
 .phead{position:sticky; top:0; z-index:1; display:flex; align-items:center; justify-content:space-between; padding:12px 16px; background:var(--panel); border-bottom:1px solid var(--line)}
-.phead h2{margin:0; font:800 14px var(--font-logo); letter-spacing:.2em}
+.phead h2{margin:0; flex:none; font:800 14px var(--font-logo); letter-spacing:.2em}
 .x{width:40px; height:40px; border-radius:10px; border:1px solid var(--line); background:#1b1c22; color:var(--fg); font-size:18px}
 .pbtns{display:flex; gap:8px}
 #peekBtn{touch-action:none; -webkit-user-select:none; user-select:none; -webkit-touch-callout:none}
@@ -657,8 +657,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
 <div class="sheet" id="sheet" hidden>
   <div class="panel" role="dialog" aria-modal="true" aria-labelledby="setupTitle">
     <div class="ptop">
-    <div class="phead"><h2 id="setupTitle">⚙ SETUP</h2><span class="pbtns"><button class="x" id="peekBtn" aria-label="押している間だけデッキを見る" title="押している間だけデッキを見る">👁</button><button class="x" id="closeSheet" aria-label="閉じる">✕</button></span></div>
-    <div class="psearch"><input type="search" id="setSearch" placeholder="設定をさがす（例：時報・リング・BPM）" aria-label="設定をさがす" autocomplete="off"><div id="setResults" hidden></div></div>
+    <div class="phead"><h2 id="setupTitle">⚙ SETUP</h2><div class="psearch"><input type="search" id="setSearch" placeholder="設定をさがす（例：時報・リング）" aria-label="設定をさがす" autocomplete="off"><div id="setResults" hidden></div></div><span class="pbtns"><button class="x" id="peekBtn" aria-label="押している間だけデッキを見る" title="押している間だけデッキを見る">👁</button><button class="x" id="closeSheet" aria-label="閉じる">✕</button></span></div>
     <nav class="ptabs" id="ptabs"><button data-tab="look" aria-pressed="true">表示</button><button data-tab="chara" aria-pressed="false">キャラクター</button><button data-tab="photo" aria-pressed="false">マイ フォト</button><button data-tab="music" aria-pressed="false">曲</button><button data-tab="radio" aria-pressed="false">ラジオ</button><button data-tab="sound" aria-pressed="false">サウンド</button><button data-tab="night" aria-pressed="false">時計・電力・タイマー</button><button data-tab="fx" aria-pressed="false">ディマー・OP演出</button><button data-tab="app" aria-pressed="false">その他</button><button data-tab="help" aria-pressed="false">使い方</button></nav>
     </div>
     <div class="pbody">
@@ -4591,7 +4590,7 @@ $('#bkFile').addEventListener('change', async e => {
 });
 
 /* ---------------- a new version is out ---------------- */
-const APP_VER = '20261130203840';                                 // stamped by build.ps1
+const APP_VER = '20261130210251';                                 // stamped by build.ps1
 const updBar = document.createElement('div'); updBar.id = 'updBar'; updBar.hidden = true;
 updBar.innerHTML = '新しいバージョンがあります <button id="updBtn">更新する</button><button id="updLater" aria-label="あとで">×</button>';
 document.body.appendChild(updBar);
