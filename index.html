@@ -36,6 +36,7 @@
 }
 :root[data-skin="vfd"]{ --lit:#5ff6e6; --lit2:#ffa24a; --dimt:rgba(95,246,230,.16); --glow:rgba(95,246,230,.55); --screen:#021311; }
 :root[data-skin="vfdb"]{ --lit:#5ff6e6; --lit2:#ffa24a; --dimt:rgba(95,246,230,.13); --glow:rgba(95,246,230,.55); --screen:#021311; }
+:root[data-skin="vfdvinyl"]{ --lit:#e4ecff; --lit2:#ff5a46; --dimt:rgba(228,236,255,.09); --glow:rgba(228,236,255,.45); --screen:#06070b; }
 :root[data-skin="vfdrec"]{ --lit:#5ff6e6; --lit2:#ffa24a; --dimt:rgba(95,246,230,.13); --glow:rgba(95,246,230,.55); --screen:#021311; }
 :root[data-skin="vfdtape"]{ --lit:#5ff6e6; --lit2:#ffa24a; --dimt:rgba(95,246,230,.13); --glow:rgba(95,246,230,.55); --screen:#021311; }
 :root[data-skin="vfdroom"]{ --lit:#5ff6e6; --lit2:#ffa24a; --dimt:rgba(95,246,230,.13); --glow:rgba(95,246,230,.55); --screen:#021311; }
@@ -138,7 +139,7 @@ button:focus-visible{outline:2px solid var(--illum); outline-offset:2px}
 .disp{left:148px; top:72px; width:664px; height:332px; border-radius:12px; overflow:hidden; background:var(--screen); color:var(--lit); transition:background .5s}
 .disp::after{content:""; position:absolute; inset:0; pointer-events:none; z-index:3;
   background:linear-gradient(172deg, rgba(255,255,255,.09) 0%, rgba(255,255,255,.02) 30%, transparent 31%);}
-:root[data-skin="vfdmine"] .disp::before, :root[data-skin="vfddrive"] .disp::before, :root[data-skin="vfdshuto"] .disp::before, :root[data-skin="vfdclub"] .disp::before, :root[data-skin="vfd"] .disp::before, :root[data-skin="vfdb"] .disp::before, :root[data-skin="vfdrec"] .disp::before, :root[data-skin="vfdtape"] .disp::before, :root[data-skin="vfdroom"] .disp::before, :root[data-skin="vfdstage"] .disp::before, :root[data-skin="vfdline"] .disp::before, :root[data-skin="vfddj"] .disp::before, :root[data-skin="vfdshuffle"] .disp::before{content:""; position:absolute; inset:0; pointer-events:none; z-index:2;
+:root[data-skin="vfdmine"] .disp::before, :root[data-skin="vfddrive"] .disp::before, :root[data-skin="vfdshuto"] .disp::before, :root[data-skin="vfdvinyl"] .disp::before, :root[data-skin="vfdclub"] .disp::before, :root[data-skin="vfd"] .disp::before, :root[data-skin="vfdb"] .disp::before, :root[data-skin="vfdrec"] .disp::before, :root[data-skin="vfdtape"] .disp::before, :root[data-skin="vfdroom"] .disp::before, :root[data-skin="vfdstage"] .disp::before, :root[data-skin="vfdline"] .disp::before, :root[data-skin="vfddj"] .disp::before, :root[data-skin="vfdshuffle"] .disp::before{content:""; position:absolute; inset:0; pointer-events:none; z-index:2;
   background: repeating-linear-gradient(0deg, rgba(0,0,0,.28) 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, rgba(0,0,0,.22) 0 1px, transparent 1px 3px);}
 .tline{position:relative; z-index:1; display:flex; align-items:center; gap:14px; height:48px; padding:6px 16px 0; font:31px/1 var(--font-seg); letter-spacing:.06em; text-shadow:0 0 10px var(--glow)}
 #srcl{flex:none; font-size:26px}
@@ -324,6 +325,7 @@ button:focus-visible{outline:2px solid var(--illum); outline-offset:2px}
 .sw{width:100%; height:22px; border-radius:4px; box-shadow:inset 0 1px 4px #000}
 .sw.vfd{background:repeating-linear-gradient(90deg,#5ff6e6 0 4px,#021311 4px 7px)}
 .sw.vfdb{background:radial-gradient(circle at 64% 58%,#ffa24a 0 5px,transparent 6px) 0 0/100% 100%,repeating-linear-gradient(90deg,transparent 0 4px,#021311 4px 5px),linear-gradient(180deg,#021311 60%,#5ff6e6 60% 64%,#021311 64% 72%,#5ff6e6 72% 75%,#021311 75%)}
+.sw.vfdvinyl{background:radial-gradient(ellipse 46% 18% at 46% 62%,#06070b 0 26%,#e4ecff 27% 30%,transparent 31% 44%,#e4ecff 45% 47%,transparent 48% 62%,#e4ecff 63% 65%,transparent 66% 82%,#e4ecff 83% 88%,transparent 89%),linear-gradient(160deg,transparent 64%,#e4ecff 64% 67%,transparent 67%) 0 0/100% 100% no-repeat,radial-gradient(circle at 76% 50%,#ff5a46 0 2px,transparent 3px),#06070b}
 .sw.vfdrec{background:radial-gradient(ellipse 30% 14% at 70% 66%,#ffa24a 0 22%,transparent 26% 40%,#5ff6e6 42% 48%,transparent 50% 64%,#5ff6e6 66% 74%,transparent 76%),linear-gradient(90deg,transparent 6%,#5ff6e6 6% 8%,transparent 8% 48%,#5ff6e6 48% 50%,transparent 50%) 0 0/100% 72% no-repeat,linear-gradient(180deg,transparent 80%,#5ff6e6 80% 84%,transparent 84%),#021311}
 .sw.vfdtape{background:radial-gradient(circle at 37% 55%,#ffa24a 0 2px,transparent 3px,#5ff6e6 3px 5px,transparent 6px),radial-gradient(circle at 63% 55%,#ffa24a 0 2px,transparent 3px,#5ff6e6 3px 4px,transparent 5px),linear-gradient(#5ff6e6,#5ff6e6) 50% 22%/60% 1px no-repeat,linear-gradient(90deg,#5ff6e6 1px,transparent 1px calc(100% - 1px),#5ff6e6 calc(100% - 1px)) 50% 50%/70% 70% no-repeat,#021311}
 .sw.vfdroom{background:radial-gradient(circle at 50% 52%,#5ff6e6 0 5px,#021311 6px 7px,transparent 8px),radial-gradient(circle at 44% 30%,#5ff6e6 0 2px,transparent 3px),radial-gradient(circle at 56% 30%,#5ff6e6 0 2px,transparent 3px),radial-gradient(circle at 50% 56%,#ffa24a 0 1px,transparent 2px),linear-gradient(#5ff6e6,#5ff6e6) 50% 88%/100% 1px no-repeat,#021311}
@@ -614,6 +616,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
           <button class="chip" data-skin="vfd"><span class="sw vfd"></span>SPECTRUM<small>蛍光管スペアナ</small></button>
           <button class="chip" data-skin="vfdb"><span class="sw vfdb"></span>BEACH<small>蛍光管サンセット</small></button>
           <button class="chip" data-skin="vfdrec"><span class="sw vfdrec"></span>TURNTABLE<small>窓辺のレコード</small></button>
+          <button class="chip" data-skin="vfdvinyl"><span class="sw vfdvinyl"></span>VINYL<small>レコードのアップ</small></button>
           <button class="chip" data-skin="vfdtape"><span class="sw vfdtape"></span>CASSETTE<small>回るカセット</small></button>
           <button class="chip" data-skin="vfdroom"><span class="sw vfdroom"></span>ROOM<small>動物と暮らす部屋</small></button>
           <button class="chip" data-skin="vfdstage"><span class="sw vfdstage"></span>STAGE<small>ステージで踊る</small></button>
@@ -1110,10 +1113,11 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
         </div>
         <div class="hpage" data-h="disp" hidden>
           <h3>ディスプレイの柄</h3>
-          <p class="rnote" style="margin:0 0 8px">全部で12種類。DISP で順に切り替わり、⚙「表示」で選んだり並べ替えたりできます。</p>
+          <p class="rnote" style="margin:0 0 8px">全部で13種類。DISP で順に切り替わり、⚙「表示」で選んだり並べ替えたりできます。</p>
           <dl class="help">
             <dt>BEACH</dt><dd>ヤシの木の浜辺。時刻に合わせて朝日・昼・夕日・月夜に変わります</dd>
             <dt>TURNTABLE</dt><dd>窓辺で回るレコード。窓の外は時刻と今の天気（雨の日は雨）に合わせて変わります</dd>
+            <dt>VINYL</dt><dd>ターンテーブルの上のレコードを、低い角度からアップで。本物の LP と同じ 33⅓ 回転で回り、溝が音に合わせて光ります（外側が低音、内側が高音）。曲が始まるとトーンアームが下りて、曲が進むにつれて内側へ。止めるとアームが戻り、レコードはゆっくり止まります。ラベルの文字も一緒に回り、手前のターンテーブルのふちのストロボの点も流れます</dd>
             <dt>CASSETTE</dt><dd>回るカセットテープ。テープの巻きは曲の進み具合に合わせて移ります</dd>
             <dt>ROOM</dt><dd>動物の暮らす部屋。食べたり寝たり、音楽が鳴ると踊ります。画面をタップするとなでられます（友達が遊びに来ているときは2匹とも喜びます）。季節によってはサンタ帽などの衣装と、ツリーや門松などの飾りも。壁の時計は今の時刻、窓は時刻と天気、ときどき友達が遊びに来ます。キャラクターは⚙「キャラクター」タブで7種類から</dd>
             <dt>STAGE</dt><dd>ステージで動物が大きく踊ります。左端では DJ（その日の友達の動物）がブースでレコードを回します（タップすると DJ も喜びます）。左右からスポットライト、床は音に合わせて光り、踊りが変わると紙吹雪。踊りは10種類（左右に揺れる・ジャンプ・手拍子・ディスコ・くるっと回る・スクワット・手を振る・シャッフル・ロボット など）で、8拍ごとに変わります。なつき度が上がると、キック・タテノリ・ツイスト・ブレイクダンス・エアギター・側転・ムーンウォーク・ハートのポーズ・決めポーズも1つずつ加わります（⚙「キャラクター」）</dd>
@@ -1241,11 +1245,11 @@ const store = {
 const FIRST_RUN = (() => { try{ for(let i = 0; i < localStorage.length; i++) if((localStorage.key(i) || '').startsWith('mdeck.')) return false; return true; }catch(e){ return false; } })();
 
 /* ---------------- state ---------------- */
-const SKINS = ['vfdb','vfdrec','vfdtape','vfdroom','vfdstage','vfdline','vfddj','vfdclub','vfddrive','vfdshuto','vfd','vfdmine'], SKIN_NAME = {vfdshuto:'SHUTOKO', vfdstage:'STAGE', vfdline:'LINE DANCE', vfddj:'DJ BOOTH', vfddrive:'CITY CRUISE', vfdclub:'CLUB', vfdroom:'ROOM', vfdtape:'CASSETTE', vfdrec:'TURNTABLE', vfd:'SPECTRUM', vfdb:'BEACH', vfdmine:'MY PHOTO'}, ILLUMS = ['blue','green','red','amber','pink','purple','aqua','white','yellow','random','auto','off'];
+const SKINS = ['vfdb','vfdrec','vfdvinyl','vfdtape','vfdroom','vfdstage','vfdline','vfddj','vfdclub','vfddrive','vfdshuto','vfd','vfdmine'], SKIN_NAME = {vfdshuto:'SHUTOKO', vfdvinyl:'VINYL', vfdstage:'STAGE', vfdline:'LINE DANCE', vfddj:'DJ BOOTH', vfddrive:'CITY CRUISE', vfdclub:'CLUB', vfdroom:'ROOM', vfdtape:'CASSETTE', vfdrec:'TURNTABLE', vfd:'SPECTRUM', vfdb:'BEACH', vfdmine:'MY PHOTO'}, ILLUMS = ['blue','green','red','amber','pink','purple','aqua','white','yellow','random','auto','off'];
 let skin = store.get('skin2','vfd'); if(!SKINS.includes(skin)) skin = 'vfd';
 let ORDER = (store.get('order', []) || []).filter(s => SKINS.includes(s));
 // An order nobody rearranged (an earlier default) moves to the current default, so new displays land in place.
-const ADDED = ['vfdrec', 'vfdtape', 'vfdroom', 'vfdclub', 'vfddrive', 'vfdmine', 'vfdstage', 'vfdline', 'vfddj', 'vfdshuto'];                       // displays added later, oldest first
+const ADDED = ['vfdrec', 'vfdtape', 'vfdroom', 'vfdclub', 'vfddrive', 'vfdmine', 'vfdstage', 'vfdline', 'vfddj', 'vfdshuto', 'vfdvinyl'];                       // displays added later, oldest first
 const DEFAULTS = ADDED.map((_, k) => SKINS.filter(s => !ADDED.slice(k).includes(s)));
 DEFAULTS.push(['vfd','vfdb', ...SKINS.filter(s => s !== 'vfd' && s !== 'vfdb' && !ADDED.includes(s))]);   // the very first default (VFD first)
 if(ORDER.length && DEFAULTS.some(d => ORDER.join() === d.slice(0, ORDER.length).join())) ORDER = [];
@@ -4408,7 +4412,7 @@ $('#bkFile').addEventListener('change', async e => {
 });
 
 /* ---------------- a new version is out ---------------- */
-const APP_VER = '20261130093446';                                 // stamped by build.ps1
+const APP_VER = '20261130094142';                                 // stamped by build.ps1
 const updBar = document.createElement('div'); updBar.id = 'updBar'; updBar.hidden = true;
 updBar.innerHTML = '新しいバージョンがあります <button id="updBtn">更新する</button><button id="updLater" aria-label="あとで">×</button>';
 document.body.appendChild(updBar);
@@ -5408,6 +5412,55 @@ function drawVFDShuto(dt){
   }
   vbEnd();
 }
+/* ---------------- VINYL: a record close up on the platter, seen low from the front, turning at 33⅓ rpm ----------------
+   Grooves in rings that light with the music (outer rings the lows, inner the highs), the label with its printing going
+   round, the spindle, the platter's strobe dots running along its edge, and the tone arm: it rests off the record while
+   nothing plays, lowers onto it when a song starts and creeps inward as the song goes on. Stopping, the platter winds down. */
+let vnRot = 0, vnSpd = 0, vnArm = 0, vnT = 0;
+function drawVFDVinyl(dt){
+  vnT += dt; vbBegin();
+  const G = DG, A = DA, K = DK, st = bands(16), playing = isActive() || DEMO;
+  const hash = n => { const s = Math.sin(n*12.9898 + 4.1)*43758.5453; return s - Math.floor(s); };
+  vnSpd += ((playing ? 1 : 0) - vnSpd)*Math.min(1, dt*(playing ? 1.6 : .7));                    // spins up quickly, winds down slowly
+  vnRot += dt*vnSpd*Math.PI*2*(100/3)/60;                                                        // 33⅓ turns a minute
+  const cx = 56, cy = 29, RX = 66, RY = 18;                                                     // the record: a wide, flattened ellipse
+  const P = (f, a) => [cx + Math.cos(a)*RX*f, cy + Math.sin(a)*RY*f];
+  // the platter's edge under the record, with the strobe dots running along the front
+  for(let a=0;a<Math.PI;a+=.02){ const [x, y] = P(1.04, a); ddot(x, y + 2, G); }
+  for(let k=0;k<90;k++){ const a = (k/90)*Math.PI*2 + vnRot*.6; if(Math.sin(a) <= .15) continue; const [x, y] = P(1.04, a); ddot(x, y + 3, (k % 2) ? G : K); }
+  // the record's rim
+  for(let a=0;a<Math.PI*2;a+=.015){ const [x, y] = P(1, a); ddot(x, y, G); }
+  // the grooves: rings of specks turning with the record; each ring brightens with its part of the music
+  const rings = [.93, .86, .79, .72, .65, .58, .51, .44, .37];
+  rings.forEach((f, i) => {
+    const lv = playing ? st.v[Math.min(15, Math.round(i*15/(rings.length - 1)))] : .15, n = Math.round(90*f);
+    for(let k=0;k<n;k++){
+      if(hash(i*97 + k) > .3 + lv*.6) continue;                                                  // louder parts: more of the ring shines
+      const a = k/n*Math.PI*2 + vnRot, [x, y] = P(f, a); ddot(x, y, G);
+    }
+  });
+  for(let a=Math.PI*1.08;a<Math.PI*1.42;a+=.025) for(const f of [.6, .64]){ const [x, y] = P(f, a); ddot(x, y, G); }       // the light caught on the vinyl (it stays put)
+  // the label, its printing going round, and the spindle
+  vbg.fillStyle = K; for(let y=-4;y<=4;y++){ const w = Math.sqrt(Math.max(0, 1 - (y/4.2)**2))*17; vbg.fillRect(Math.round(cx - w), cy + y, Math.round(w*2) + 1, 1); }
+  for(let a=0;a<Math.PI*2;a+=.06){ const [x, y] = P(.27, a); ddot(x, y, G); }
+  for(let k=0;k<26;k++){ const a = vnRot + k*.09; if(k % 5 === 4) continue; const [x, y] = P(.2, a); ddot(x, y, G); }          // the printed title running round
+  for(let k=0;k<8;k++){ const a = vnRot + Math.PI + k*.12; const [x, y] = P(.13, a); ddot(x, y, G); }
+  ddot(cx, cy, G); ddot(cx, cy - 1, G); ddot(cx, cy - 2, A);                                     // the spindle
+  // the tone arm: pivot top right; on the record while playing, creeping inward with the song
+  let cur = 0, dur = 0; if(mode === 'file'){ cur = audio.currentTime; dur = audio.duration || 0; }
+  const prog = dur && isFinite(dur) ? Math.min(1, cur/dur) : .35;
+  vnArm += ((playing ? 1 : 0) - vnArm)*Math.min(1, dt*1.2);
+  const onRec = P(.9 - prog*.5, -.42), rest = [cx + RX*1.0 + 4, cy - 6];
+  const hx = rest[0] + (onRec[0] - rest[0])*vnArm, hy = rest[1] + (onRec[1] - rest[1])*vnArm - (1 - vnArm)*3;
+  const px = 128, py = 3;
+  for(let a=0;a<6.3;a+=.5) ddot(px + Math.cos(a)*2.5, py + Math.sin(a)*1.6, G); ddot(px, py, A);   // the pivot
+  dline(px - 1, py + 1, hx + 4, hy - 3, G);                                                     // the arm
+  vbg.fillStyle = K; vbg.fillRect(Math.round(hx) - 1, Math.round(hy) - 3, 7, 3);
+  dline(hx - 1, hy - 3, hx + 5, hy - 3, G); dline(hx - 1, hy - 1, hx + 4, hy - 1, G); ddot(hx - 1, hy - 2, G);   // the headshell
+  ddot(hx + 6, hy - 4, G); ddot(hx + 7, hy - 4, G);                                              // the finger lift
+  ddot(hx, hy, A); if(vnArm > .9 && playing) ddot(hx, hy + 1, A);                                // the stylus (red) on the groove
+  vbEnd();
+}
 function drawVFDDrive(dt){
   drT += dt;
   const st = bands(16), bass = (st.v[0] + st.v[1] + st.v[2])/3;
@@ -5526,7 +5579,7 @@ function frame(now){
   g.setTransform(DPR,0,0,DPR,0,0);
   glowUsed = false; glowMain = false; glowSoft = 0;
   try{   // a zero-size screen (app opened in the background, mid-rotation) must not stop the animation loop
-    if(W*DPR >= 1) { if(bootT < BOOT_LEN) drawBoot(dt); else if(skin === 'vfdb') drawVFDBeach(dt); else if(skin === 'vfdrec') drawVFDTurntable(dt); else if(skin === 'vfdtape') drawVFDCassette(dt); else if(skin === 'vfdroom') drawVFDRoom(dt); else if(skin === 'vfdstage') drawDanceStage(dt); else if(skin === 'vfdline') drawDanceLine(dt); else if(skin === 'vfddj') drawDanceDJ(dt); else if(skin === 'vfdclub') drawVFDClub(dt); else if(skin === 'vfddrive') drawVFDDrive(dt); else if(skin === 'vfdshuto') drawVFDShuto(dt); else if(skin === 'vfdmine') drawMine(dt); else if(skin === 'vfdshuffle') drawShuffle(dt); else if(LOGOS[skin]) drawVFDLogo(LOGOS[skin]); else drawVFD(); }
+    if(W*DPR >= 1) { if(bootT < BOOT_LEN) drawBoot(dt); else if(skin === 'vfdb') drawVFDBeach(dt); else if(skin === 'vfdrec') drawVFDTurntable(dt); else if(skin === 'vfdvinyl') drawVFDVinyl(dt); else if(skin === 'vfdtape') drawVFDCassette(dt); else if(skin === 'vfdroom') drawVFDRoom(dt); else if(skin === 'vfdstage') drawDanceStage(dt); else if(skin === 'vfdline') drawDanceLine(dt); else if(skin === 'vfddj') drawDanceDJ(dt); else if(skin === 'vfdclub') drawVFDClub(dt); else if(skin === 'vfddrive') drawVFDDrive(dt); else if(skin === 'vfdshuto') drawVFDShuto(dt); else if(skin === 'vfdmine') drawMine(dt); else if(skin === 'vfdshuffle') drawShuffle(dt); else if(LOGOS[skin]) drawVFDLogo(LOGOS[skin]); else drawVFD(); }
   }catch(e){ if(!frame.err){ frame.err = 1; console.error(e); } }   // report a drawing error once, keep the loop alive
   if(glowMain && !glowUsed && W*DPR >= 1){                     // spectrum screens: the whole picture, shrunk, with the dark parts pushed to black
     const gw = Math.max(1, Math.round(W/4)), gh = Math.max(1, Math.round(H/4));
