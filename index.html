@@ -267,6 +267,8 @@ button:focus-visible{outline:2px solid var(--illum); outline-offset:2px}
 .bondv .hearts{color:#ff5fb0; font-size:17px; letter-spacing:2px; text-shadow:0 0 8px rgba(255,95,176,.6)}
 .bondv .hearts i{color:#3a3c43; font-style:normal; text-shadow:none}
 .bondv small{color:var(--muted); font:400 12px var(--font-ui)}
+.bondv .bbar{display:block; height:6px; border-radius:3px; background:#2a2c33; overflow:hidden; max-width:280px}
+.bondv .bbar i{display:block; height:100%; background:#ff5fb0; box-shadow:0 0 8px rgba(255,95,176,.6)}
 .stToday{margin:4px 0 10px; font-size:13px}
 .stBars{display:flex; gap:8px; align-items:flex-end; height:96px; max-width:420px}
 .stBar{flex:1; height:100%; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; gap:4px}
@@ -1161,7 +1163,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
             <dt>季節の衣装と飾り</dt><dd>はじめから ON。12/1〜25 はサンタ帽とクリスマスツリー、12/30〜1/7 は鉢巻きと門松、3/25〜4/10 は桜の花と桜の木、7/20〜8/31 はサングラスとひまわり、10/20〜31 は魔女の帽子とかぼちゃのランタン。動物が自動で着替えて、そばに飾りが出ます（ROOM は観葉植物の代わりに）。OFF にすると衣装も飾りも出ません<br><small>季節を待たずに見たいときは、アドレスの最後に ?costume=santa（ほかに newyear・sakura・summer・halloween）を付けて開きます</small></dd>
             <dt>誕生日・記念日</dt><dd>日付と名前（なくてもOK）を3つまで登録。その日は季節の衣装より優先して、動物がパーティー帽をかぶり、そばにケーキ（ろうそくが揺れる）。1段目に「HAPPY BIRTHDAY 名前」（記念日は HAPPY ANNIVERSARY）が、開いたときと15分ごとに流れます。年は関係なく毎年その月日に<br><small>先に見たいときは、アドレスの最後に ?anniv=bd（記念日は ?anniv=an）</small></dd>
             <dt>名前</dt><dd>⚙「キャラクター」の動物の下の欄で、動物に名前（10文字まで）を付けられます。名前は、なつき度の欄（「ミケ のなつき度」）、レベルアップのお知らせ、なでたとき（「ミケ ♥」）に出ます</dd>
-            <dt>なつき度</dt><dd>曲を一緒に聴いた時間（1分で1pt）と、なでた回数（1回3pt。続けてタップしても数えるのは4秒に1回）で、レベルが1〜10に上がり、ハートが増えます（15・30・70・120・200・300・450・600・1000pt で次へ）。レベルが上がるたびに新しい踊りを覚えて、STAGE・LINE DANCE で踊るようになります（LV2 キック・LV3 タテノリ・LV4 ツイスト・LV5 ブレイクダンス・LV6 エアギター・LV7 側転・LV8 ムーンウォーク・LV9 両手のハートのポーズ・LV10 決めポーズ）。レベルが上がると1段目に「♥ LEVEL UP LV7」のように出ます（新しい踊りを覚えたときは「NEW MOVE」）<br><small>先に見たいときは、アドレスの最後に ?bond=9（1〜10）</small></dd>
+            <dt>なつき度</dt><dd>曲を一緒に聴いた時間（1分で1pt）と、なでた回数（1回3pt。続けてタップしても数えるのは4秒に1回）で、レベルが1〜99に上がります（LV10 までは 15・30・70・120・200・300・450・600・1000pt で次へ。その先は1つ上がるごとに少しずつ多く必要で、LV20 はおよそ2,500pt、LV50 は約10,600pt、LV99 は約35,000pt）。ハートは10レベルごとに1つ増え、ピンクのバーは次のレベルまでの進み具合です。LV10 まではレベルが上がるたびに新しい踊りを覚えて、STAGE・LINE DANCE で踊るようになります（LV2 キック・LV3 タテノリ・LV4 ツイスト・LV5 ブレイクダンス・LV6 エアギター・LV7 側転・LV8 ムーンウォーク・LV9 両手のハートのポーズ・LV10 決めポーズ）。レベルが上がると1段目に「♥ LEVEL UP LV7」のように出ます（新しい踊りを覚えたときは「NEW MOVE」、LV99 で「MAX」）<br><small>先に見たいときは、アドレスの最後に ?bond=9（1〜99）</small></dd>
             <dt>なでる</dt><dd>ROOM・STAGE・LINE DANCE・DJ BOOTH で画面をタップすると（パソコンではクリック。長押しでもOK）、動物が両手を上げて喜び、ハートが出ます。ROOM に友達が遊びに来ているときは2匹とも、LINE DANCE では3匹と DJ、STAGE では踊る子と DJ が喜びます。4秒以内に続けて3回タップすると、くるくる回ります（スマホが少しブルッと震えます）</dd>
             <dt>天気で着替える</dt><dd>はじめから ON。右上の天気マークと同じ天気で、雨の日は傘、雪の日はマフラー、30℃以上の日はうちわを持ちます。季節の衣装や誕生日の帽子と一緒に着られます。天気は位置情報を許可していると分かります<br><small>先に見たいときは、アドレスの最後に ?wxwear=rain（ほかに snow・hot）</small></dd>
             <dt>どこで会える？</dt><dd>ディスプレイの ROOM（部屋で暮らす）と、STAGE・LINE DANCE・DJ BOOTH（音楽に合わせて踊る）。ディスプレイは DISP か ⚙「表示」で切り替えます。くわしくは「ディスプレイ」のページへ</dd>
@@ -3186,11 +3188,15 @@ function drawVFDRoom(dt){
    10 levels: 0 · 15 · 30 · 70 · 120 (ブレイクダンス) · 200 · 300 (側転) · 450 · 600 (ハートのポーズ) · 1000 pt.
    The moves come at the same points as when there were 5 levels. 1 pt = 1 minute of music, a pet = 3 pt. */
 var bond = store.get('bond', null) || { min: 0, pets: 0 };
-const BOND_LV = [0, 15, 30, 70, 120, 200, 300, 450, 600, 1000], BOND_MAX = BOND_LV.length;
+// up to LV99: the first ten as before (the moves come with them), then each level asks a little more than the last
+// (LV20 ≈ 2,500 pt, LV50 ≈ 10,600 pt, LV99 ≈ 35,000 pt; 1 pt = a minute of music together)
+const BOND_LV = [0, 15, 30, 70, 120, 200, 300, 450, 600, 1000];
+for(let l = 11; l <= 99; l++){ const k = l - 10; BOND_LV.push(Math.round(1000 + 120*k + 3*k*k)); }
+const BOND_MAX = BOND_LV.length;
 // the moves learned on the way up (one at every level from 2); STAGE and LINE DANCE pick from them with the basic 10
 const BOND_MOVES = [[2, 'kick'], [3, 'bounce'], [4, 'twist'], [5, 'break'], [6, 'guitar'], [7, 'cartwheel'], [8, 'moon'], [9, 'heart'], [10, 'finale']];
 const BOND_MOVE_LV = BOND_MOVES.map(x => x[0]);
-const bondUpMsg = l => '♥ LEVEL UP  ' + (petName ? petName + ' ' : '') + 'LV' + l + (BOND_MOVE_LV.includes(l) ? '  NEW MOVE' : '') + (l === BOND_MAX ? '  MAX' : '');
+const bondUpMsg = l => '♥ LEVEL UP  ' + (petName ? petName + ' ' : '') + 'LV' + l + (BOND_MOVE_LV.includes(l) ? '  NEW MOVE' : '') + (l === BOND_MAX ? '  MAX' : l % 10 === 0 && l > 10 ? '  ♥' : '');
 function bondPts(){ return Math.floor(bond.min + bond.pets*3); }
 function bondLevel(){ const p = bondPts(); let l = 1; BOND_LV.forEach((v, i) => { if(p >= v) l = i + 1; }); return l; }
 function bondAdd(k, v){
@@ -3203,7 +3209,9 @@ function escHtml(s){ return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '
 function renderBond(){
   const el = $('#bondView'); if(!el) return;
   const l = bondLevel(), p = bondPts(), next = BOND_LV[l];
-  el.innerHTML = `<span class="hearts">${'♥'.repeat(l)}<i>${'♥'.repeat(BOND_MAX - l)}</i></span> ${petName ? escHtml(petName) + ' の' : ''}なつき度 ${l} / ${BOND_MAX}` + (next ? `<small>次まで あと ${next - p} pt（曲を一緒に聴くと1分1pt、なでると3pt）</small>` : '<small>いちばん仲よし！</small>');
+  const hh = Math.min(10, Math.floor(l/10) + 1), pr = next ? Math.round((p - BOND_LV[l - 1])/(next - BOND_LV[l - 1])*100) : 100;   // a heart for every ten levels
+  el.innerHTML = `<span class="hearts">${'♥'.repeat(hh)}<i>${'♥'.repeat(10 - hh)}</i></span> ${petName ? escHtml(petName) + ' の' : ''}なつき度 LV${l} / ${BOND_MAX}`
+    + `<span class="bbar"><i style="width:${pr}%"></i></span>` + (next ? `<small>次まで あと ${next - p} pt（曲を一緒に聴くと1分1pt、なでると3pt）</small>` : '<small>いちばん仲よし！</small>');
 }
 function dnMovesNow(){
   const l = bondLevel(), m = DN_MOVES.slice();
@@ -4455,7 +4463,7 @@ $('#bkFile').addEventListener('change', async e => {
 });
 
 /* ---------------- a new version is out ---------------- */
-const APP_VER = '20261130200249';                                 // stamped by build.ps1
+const APP_VER = '20261130200405';                                 // stamped by build.ps1
 const updBar = document.createElement('div'); updBar.id = 'updBar'; updBar.hidden = true;
 updBar.innerHTML = '新しいバージョンがあります <button id="updBtn">更新する</button><button id="updLater" aria-label="あとで">×</button>';
 document.body.appendChild(updBar);
