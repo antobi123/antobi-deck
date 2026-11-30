@@ -251,10 +251,10 @@ button:focus-visible{outline:2px solid var(--illum); outline-offset:2px}
 /* DISC LOAD・SETUP の色 (⚙「表示」): the lit navy (default), or the panel's or the keys' colour */
 :root[data-bar="panel"] .bar, :root[data-bar="keys"] .bar{box-shadow:0 0 0 1px #000, inset 0 1px 0 rgba(255,255,255,.28), 0 3px 0 rgba(0,0,0,.55), 0 4px 6px rgba(0,0,0,.35)}
 :root[data-bar="panel"] .bar{background:linear-gradient(180deg,var(--p1) 0%,var(--p3) 55%,var(--p5) 100%)}
-/* on the panel colour the glowing letters wash out, so they are printed in the panel's own label ink instead */
+/* on the panel or key colour the glowing letters wash out, so they are printed in ink instead (the panel's label ink; dark or light ink on the keys) */
 :root[data-bar="panel"] .bar{color:var(--ltext); text-shadow:0 1px 0 var(--lshadow); font-weight:800}
-:root[data-bar="keys"] .bar{background:linear-gradient(180deg,#45464c 0%,#1c1d21 40%,#09090b 100%)}
-:root[data-bar="keys"]:is([data-keys="silver"],[data-keys="white"],[data-keys="gold"],[data-keys="chrome"],[data-keys="lav"],[data-keys="rose"],[data-keys="sage"],[data-keys="ivory"],[data-keys="lemon"]) .bar{text-shadow:0 0 5px var(--illum), 0 1px 0 rgba(0,0,0,.6), 0 -1px 0 rgba(0,0,0,.35)}
+:root[data-bar="keys"] .bar{background:linear-gradient(180deg,#45464c 0%,#1c1d21 40%,#09090b 100%); color:#e8e9ee; text-shadow:0 -1px 0 rgba(0,0,0,.6); font-weight:800}
+:root[data-bar="keys"]:is([data-keys="silver"],[data-keys="white"],[data-keys="gold"],[data-keys="chrome"],[data-keys="lav"],[data-keys="rose"],[data-keys="sage"],[data-keys="ivory"],[data-keys="lemon"]) .bar{color:#23252b; text-shadow:0 1px 0 rgba(255,255,255,.55)}
 .k:active{transform:translateY(2px); box-shadow:0 0 0 1px #000, inset 0 1px 0 rgba(255,255,255,.15), 0 1px 0 rgba(0,0,0,.55)}
 .k.on{color:#fff; text-shadow:0 0 6px var(--illum), 0 0 14px var(--illum)}
 .k.oplit, .bar.oplit, :root[data-bar] .bar.oplit{box-shadow:0 0 0 1px #000, 0 0 14px var(--illum), 0 0 26px var(--illumglow), inset 0 0 8px var(--illumglow); color:#fff; transition:box-shadow .18s, color .18s}
@@ -761,7 +761,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
           <button class="chip" data-bar="panel"><span class="sw" style="background:linear-gradient(180deg,var(--p1),var(--p3) 55%,var(--p5))"></span>パネルと同じ色</button>
           <button class="chip" data-bar="keys"><span class="sw" style="background:linear-gradient(180deg,#45464c,#1c1d21 40%,#09090b)"></span>ボタンと同じ色</button>
         </div>
-        <p class="rnote">上の左右の「▲ DISC LOAD」「SETUP ⚙」の色。はじめは「光るネイビー」（いままでの色）。「パネルと同じ色」「ボタンと同じ色」にすると、パネルやボタンの色を変えたときに一緒に変わります。「パネルと同じ色」の文字は、見やすいようにパネルの文字と同じ色で印刷したようになります。</p>
+        <p class="rnote">上の左右の「▲ DISC LOAD」「SETUP ⚙」の色。はじめは「光るネイビー」（いままでの色）。「パネルと同じ色」「ボタンと同じ色」にすると、パネルやボタンの色を変えたときに一緒に変わります。「パネルと同じ色」「ボタンと同じ色」の文字は、見やすいように光らせず、色に合わせた濃い色か白っぽい色で印刷したようになります。</p>
       </section>
       <section data-tab="look">
         <h3>スペアナ</h3>
@@ -1241,7 +1241,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
             <dt>👁（SETUP の右上）</dt><dd>押している間だけ SETUP が透けて、うしろのデッキが見えます。色を変えたら👁を押して、似合うか確かめて</dd>
             <dt>パネルの色</dt><dd>本体の色（VOLUME・SEEK のボタン、左右の楕円の縁、ANTOBi のバッジも同じ色味に）。シルバー・ブラック・ガンメタ・ゴールド・パールホワイト・メタリックレッド・メタリックブルー・メタリックピンク・ターコイズブルー・カーボン・ラベンダー・ローズ・セージグリーン・アイボリー・レモンイエロー（やさしいパステル調）</dd>
             <dt>ボタンの色</dt><dd>DISP・SRC・1〜6・⏮ ▶ ⏭ などの四角いボタンの色。ブラック（はじめはこれ）・ガンメタ・シルバー・ホワイト・レッド・ブルー・ゴールド・クローム（上のエンブレムの文字と同じメッキ調）・ピンク・パープル・ラベンダー・ローズ・セージグリーン・アイボリー・レモンイエロー（パネルと同じパステル調）。文字はキー照明の色で光ります</dd>
-            <dt>DISC LOAD・SETUP の色</dt><dd>上の左右の「▲ DISC LOAD」「SETUP ⚙」の色。光るネイビー（はじめはこれ・いままでの色）・パネルと同じ色・ボタンと同じ色から選べます。パネルやボタンの色を変えると一緒に変わります。文字は、ネイビーとボタン色ではキー照明の色で光り、パネル色ではパネルの文字と同じ色（見やすさ優先）になります</dd>
+            <dt>DISC LOAD・SETUP の色</dt><dd>上の左右の「▲ DISC LOAD」「SETUP ⚙」の色。光るネイビー（はじめはこれ・いままでの色）・パネルと同じ色・ボタンと同じ色から選べます。パネルやボタンの色を変えると一緒に変わります。文字は、ネイビーではキー照明の色で光り、パネル色・ボタン色では見やすいように光らせず、パネルの文字と同じ色（ボタン色では濃い色か白っぽい色）になります</dd>
             <dt>スペアナ</dt><dd>10種類。BAR（バー）・CENTER（センター対称）・PEAK（ピーク点）・L/R METER（レベルメーター）・SCOPE（オシロスコープ）・WATERFALL（滝）・RING（リング）・MOUNTAIN（山なみ）・NEEDLE（針のメーター）・SPARK（火花）。SPECTRUM の画面に出ます。DISC 中は 6 ボタンでも順に切り替え。曲を聴いているときは、うしろにその曲のジャケットが浮かびます（くっきり（MY PHOTO と同じ解像度）・ドット（VFD 風の粗いドット）を選べます。⚙「表示」の「曲のジャケットを背景に」で カラー（はじめはこれ）・単色（ディスプレイの色）・OFF を選べます。はじめはスペアナが半透明になってジャケットが透けて見えます。「透過しない」も選べます）</dd>
             <dt>時計</dt><dd>⚙「時計・電池」タブで、右上の時計を24時間か12時間（AM/PM）に。時報（毎正時のピッ・ピッ・ピッ・ポーン）も同じタブで。目覚ましの画面も同じ表示になります</dd>
             <dt>MY PHOTO</dt><dd>⚙「マイ フォト」タブで自分の写真やロゴを<b>5枚まで</b>登録。1枚ずつ「使う／使わない」を選べて、プレビューで確認できます。画像をタップで差し替え、「消す」は2回押し。スペアナのバーは半透明で、写真が透けて見えます（⚙「表示」の「スペアナを透過／透過しない」で切り替え）</dd>
@@ -4615,7 +4615,7 @@ $('#bkFile').addEventListener('change', async e => {
 });
 
 /* ---------------- a new version is out ---------------- */
-const APP_VER = '20261130223132';                                 // stamped by build.ps1
+const APP_VER = '20261130223456';                                 // stamped by build.ps1
 const updBar = document.createElement('div'); updBar.id = 'updBar'; updBar.hidden = true;
 updBar.innerHTML = '新しいバージョンがあります <button id="updBtn">更新する</button><button id="updLater" aria-label="あとで">×</button>';
 document.body.appendChild(updBar);
