@@ -187,6 +187,9 @@ button:focus-visible{outline:2px solid var(--illum); outline-offset:2px}
   background:linear-gradient(180deg,var(--b1),var(--b2) 50%,var(--b3) 100%);
   box-shadow:0 0 0 2px #55575e, inset 0 1px 0 #fff, 0 2px 4px rgba(0,0,0,.4);
   display:grid; place-items:center; font:800 12px/1 var(--font-logo); letter-spacing:.16em; color:var(--btext); text-shadow:0 1px 0 var(--lshadow)}
+/* エンブレムの枠 OFF (the default): just the chrome letters on the panel, a little larger, no oval around them */
+:root.noframe .badge{background:none; box-shadow:none}
+:root.noframe .badge .chrome{font-size:16px; letter-spacing:.18em}
 /* the name in chrome letters: a polished-metal gradient with a dark edge so it reads on every panel colour */
 .badge .chrome{background:linear-gradient(180deg,#ffffff 0%,#dfe2e8 34%,#7a7f89 50%,#3e424a 56%,#b8bcc5 74%,#f6f7f9 100%);
   -webkit-background-clip:text; background-clip:text; color:transparent; text-shadow:none; font-weight:900; font-size:13px;
@@ -996,6 +999,12 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
         <h3>デッキの名前</h3>
         <div class="avrow"><input type="text" id="brandName" maxlength="10" placeholder="ANTOBi" aria-label="デッキの名前"><button class="pbtn" id="brandReset" type="button">元に戻す</button></div>
         <p class="rnote">上のまん中の銀色のエンブレムと、オープニング演出に出る名前（はじめは ANTOBi）。10文字まで。自分の名前やニックネームにすると、自分だけのデッキになります。</p>
+        <h3 style="margin-top:14px">名前のまわりの枠</h3>
+        <div class="chips" id="frameChips">
+          <button class="chip" data-frame="0">枠なし</button>
+          <button class="chip" data-frame="1">楕円の枠で囲む</button>
+        </div>
+        <p class="rnote">上のまん中の名前を、銀色の楕円の枠で囲むかどうか。はじめは枠なしで、メッキの文字だけがパネルに浮かびます。</p>
         <h3 style="margin-top:14px">型番</h3>
         <div class="avrow"><input type="text" id="modelName" maxlength="10" placeholder="ATB-900MJ" aria-label="型番" autocapitalize="characters" style="text-transform:uppercase"><button class="pbtn" id="modelReset" type="button">元に戻す</button></div>
         <p class="rnote">デッキ左上と、オープニング演出の名前の下に出る型番（はじめは ATB-900MJ）。英大文字・数字・「-」「.」「/」で10文字まで（小文字は大文字になります）。</p>
@@ -1060,7 +1069,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
             <dt>サウンド</dt><dd>イコライザー・クロスフェード・音量をそろえる・ブースト・操作音・自動で再開</dd>
             <dt>時計・電力・タイマー</dt><dd>時計の表示（24時間／12時間）・時報・省電力モード・電池が少ないときの自動省電力・おやすみモード・目覚まし（それぞれ流すラジオ局も選べる）</dd>
             <dt>ディマー・OP演出</dt><dd>夜のディマー・オープニング演出</dd>
-            <dt>その他</dt><dd>デッキの名前・型番・今日の音楽・ラジオの通信量・友達に教える・設定のバックアップ・更新のお知らせ</dd>
+            <dt>その他</dt><dd>デッキの名前・名前のまわりの枠・型番・今日の音楽・ラジオの通信量・友達に教える・設定のバックアップ・更新のお知らせ</dd>
             <dt>使い方</dt><dd>このページ。開くと最初に左端の「ホーム画面に追加」が出ます。そこにアプリとして使う手順（インストール）、「はじめに」に「はじめての案内をもう一度見る」</dd>
           </dl>
         </div>
@@ -1209,6 +1218,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
             <dt>今日の音楽</dt><dd>今日聴いた時間・曲数・平均テンポ（BPM）と、1週間分の棒グラフ。毎日21時に、その日の記録が1段目に流れます（その日に1分以上聴いたとき）</dd>
             <dt>設定のバックアップ</dt><dd>「設定を書き出す」で、ラジオのプリセット・表示や音の設定・聴いた曲の履歴を1つのファイルに保存。「設定を読み込む」で元に戻せます。機種変更のときや、友達に同じ設定を渡すときに。入れた曲は含まれません。いまの設定を最初に戻したいだけなら、各タブの一番下の「このタブを最初の設定に戻す」が手軽です</dd>
             <dt>型番</dt><dd>デッキ左上と、オープニング演出に出る型番（はじめは ATB-900MJ）を変えられます。英大文字・数字・「-」「.」「/」で10文字まで。「元に戻す」で ATB-900MJ に戻ります</dd>
+            <dt>名前のまわりの枠</dt><dd>上のまん中の名前を銀色の楕円の枠で囲むかどうか。はじめは「枠なし」で、メッキの文字だけが浮かびます</dd>
             <dt>デッキの名前</dt><dd>上のまん中の銀色のエンブレムと、オープニング演出に出る名前を変えられます（10文字まで。はじめは ANTOBi）。「元に戻す」で ANTOBi に戻ります</dd>
             <dt>友達に教える</dt><dd>「友達に教える」でスマホの共有メニューが開き、LINE やメールでアプリのURLを送れます。「URLをコピー」で貼り付け用にも。送られるのはURLだけです</dd>
             <dt>メモ</dt><dd>入れた曲はこの端末の中だけで再生され、どこにも送信されません</dd>
@@ -4468,7 +4478,7 @@ $('#bkFile').addEventListener('change', async e => {
 });
 
 /* ---------------- a new version is out ---------------- */
-const APP_VER = '20261130200610';                                 // stamped by build.ps1
+const APP_VER = '20261130200702';                                 // stamped by build.ps1
 const updBar = document.createElement('div'); updBar.id = 'updBar'; updBar.hidden = true;
 updBar.innerHTML = '新しいバージョンがあります <button id="updBtn">更新する</button><button id="updLater" aria-label="あとで">×</button>';
 document.body.appendChild(updBar);
@@ -4991,6 +5001,14 @@ function setBrand(v, announce){
   bootPx = null; if(announce) flash('NAME  ' + brand, 1200);
 }
 $('#brandName').addEventListener('change', e => setBrand(e.target.value, true));
+var badgeFrame = store.get('badgeFrame', false) === true;          // the oval around the name: off by default
+function setFrame(v, announce){
+  badgeFrame = v; store.set('badgeFrame', v); root.classList.toggle('noframe', !v);
+  document.querySelectorAll('#frameChips .chip').forEach(b => b.setAttribute('aria-pressed', (b.dataset.frame === '1') === v));
+  if(announce) flash(v ? 'EMBLEM  FRAME' : 'EMBLEM  NO FRAME', 900);
+}
+document.querySelectorAll('#frameChips .chip').forEach(b => b.addEventListener('click', () => setFrame(b.dataset.frame === '1', true)));
+setFrame(badgeFrame, false);
 $('#brandReset').addEventListener('click', () => { $('#brandName').value = ''; setBrand('', true); });
 const bootTxt = document.createElement('canvas'); bootTxt.width = VB_C; bootTxt.height = VB_R;
 function bootText(){                                       // the words, drawn once at the matrix's own resolution
