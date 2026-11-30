@@ -652,19 +652,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
         </div>
       </section>
       <section data-tab="look">
-        <h3>ボタンの色</h3>
-        <div class="chips" id="keysChips">
-          <button class="chip" data-keys="black"><span class="sw" style="background:linear-gradient(180deg,#45464c,#1c1d21 40%,#09090b)"></span>ブラック</button>
-          <button class="chip" data-keys="gun"><span class="sw" style="background:linear-gradient(180deg,#7b808a,#3d414a 40%,#22252b)"></span>ガンメタ</button>
-          <button class="chip" data-keys="silver"><span class="sw" style="background:linear-gradient(180deg,#eef0f3,#b3b6bd 40%,#80838a)"></span>シルバー</button>
-          <button class="chip" data-keys="white"><span class="sw" style="background:linear-gradient(180deg,#fff,#e1e2e7 40%,#bdbfc6)"></span>ホワイト</button>
-          <button class="chip" data-keys="red"><span class="sw" style="background:linear-gradient(180deg,#d0545a,#8f1d24 40%,#560c11)"></span>レッド</button>
-          <button class="chip" data-keys="blue"><span class="sw" style="background:linear-gradient(180deg,#5a7fc0,#21407c 40%,#0e1d42)"></span>ブルー</button>
-          <button class="chip" data-keys="gold"><span class="sw" style="background:linear-gradient(180deg,#f3dc95,#b8923c 40%,#7c5c1c)"></span>ゴールド</button>
-          <button class="chip" data-keys="chrome"><span class="sw" style="background:linear-gradient(180deg,#fff 0%,#e4e7ec 30%,#9a9ea7 47%,#4a4e57 53%,#9ea2ab 70%,#eef0f3 100%)"></span>クローム</button>
-        </div>
-        <p class="rnote">DISP・SRC・1〜6・⏮ ▶ ⏭ などの四角いボタンの色。文字はキー照明の色のまま光ります。</p>
-        <h3 style="margin-top:14px">パネルの色</h3>
+        <h3>パネルの色</h3>
         <div class="chips" id="panelChips">
           <button class="chip" data-panel="silver"><span class="sw" style="background:linear-gradient(180deg,#dedfe3,#9b9da4 55%,#7a7c83)"></span>シルバー</button>
           <button class="chip" data-panel="black"><span class="sw" style="background:linear-gradient(180deg,#4a4b51,#18191c 55%,#0b0b0d)"></span>ブラック</button>
@@ -677,6 +665,18 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
           <button class="chip" data-panel="turq"><span class="sw" style="background:linear-gradient(180deg,#b9f3ee,#22a99f 55%,#0f6b66)"></span>ターコイズブルー</button>
           <button class="chip" data-panel="carbon"><span class="sw" style="background:repeating-linear-gradient(45deg,rgba(255,255,255,.12) 0 2px,transparent 2px 4px),linear-gradient(180deg,#3a3b40,#0e0f11)"></span>カーボン</button>
         </div>
+        <h3 style="margin-top:14px">ボタンの色</h3>
+        <div class="chips" id="keysChips">
+          <button class="chip" data-keys="black"><span class="sw" style="background:linear-gradient(180deg,#45464c,#1c1d21 40%,#09090b)"></span>ブラック</button>
+          <button class="chip" data-keys="gun"><span class="sw" style="background:linear-gradient(180deg,#7b808a,#3d414a 40%,#22252b)"></span>ガンメタ</button>
+          <button class="chip" data-keys="silver"><span class="sw" style="background:linear-gradient(180deg,#eef0f3,#b3b6bd 40%,#80838a)"></span>シルバー</button>
+          <button class="chip" data-keys="white"><span class="sw" style="background:linear-gradient(180deg,#fff,#e1e2e7 40%,#bdbfc6)"></span>ホワイト</button>
+          <button class="chip" data-keys="red"><span class="sw" style="background:linear-gradient(180deg,#d0545a,#8f1d24 40%,#560c11)"></span>レッド</button>
+          <button class="chip" data-keys="blue"><span class="sw" style="background:linear-gradient(180deg,#5a7fc0,#21407c 40%,#0e1d42)"></span>ブルー</button>
+          <button class="chip" data-keys="gold"><span class="sw" style="background:linear-gradient(180deg,#f3dc95,#b8923c 40%,#7c5c1c)"></span>ゴールド</button>
+          <button class="chip" data-keys="chrome"><span class="sw" style="background:linear-gradient(180deg,#fff 0%,#e4e7ec 30%,#9a9ea7 47%,#4a4e57 53%,#9ea2ab 70%,#eef0f3 100%)"></span>クローム</button>
+        </div>
+        <p class="rnote">DISP・SRC・1〜6・⏮ ▶ ⏭ などの四角いボタンの色。文字はキー照明の色のまま光ります。</p>
       </section>
       <section data-tab="look">
         <h3>スペアナ</h3>
@@ -1145,8 +1145,8 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
             <dt>通信・電池の小窓</dt><dd>電波・Wi-Fi・電池の表示をどこに出すか。ボタンの絵が置き場所です（画面の中・右・左・右（電池が上）・左（電池が上）・電波 左／電池 右・電波 右／電池 左・表示しない）。「右」「左」は、電波と Wi-Fi が上の角、電池が下の角に分かれます。「電池が上」はその上下が逆です</dd>
             <dt>並び替え</dt><dd>ディスプレイ右上の「並び替え」。一番上の柄が最初の柄になります</dd>
             <dt>ディスプレイの色</dt><dd>標準・パープル・ブルー・レッド・グリーン。全部の柄の色が変わります</dd>
-            <dt>ボタンの色</dt><dd>DISP・SRC・1〜6・⏮ ▶ ⏭ などの四角いボタンの色。ブラック（はじめはこれ）・ガンメタ・シルバー・ホワイト・レッド・ブルー・ゴールド・クローム（上のエンブレムの文字と同じメッキ調）。文字はキー照明の色で光ります</dd>
             <dt>パネルの色</dt><dd>本体の色（VOLUME・SEEK のボタン、左右の楕円の縁、ANTOBi のバッジも同じ色味に）。シルバー・ブラック・ガンメタ・ゴールド・パールホワイト・メタリックレッド・メタリックブルー・メタリックピンク・ターコイズブルー・カーボン</dd>
+            <dt>ボタンの色</dt><dd>DISP・SRC・1〜6・⏮ ▶ ⏭ などの四角いボタンの色。ブラック（はじめはこれ）・ガンメタ・シルバー・ホワイト・レッド・ブルー・ゴールド・クローム（上のエンブレムの文字と同じメッキ調）。文字はキー照明の色で光ります</dd>
             <dt>スペアナ</dt><dd>10種類。BAR（バー）・CENTER（センター対称）・PEAK（ピーク点）・L/R METER（レベルメーター）・SCOPE（オシロスコープ）・WATERFALL（滝）・RING（リング）・MOUNTAIN（山なみ）・NEEDLE（針のメーター）・SPARK（火花）。SPECTRUM の画面に出ます。DISC 中は 6 ボタンでも順に切り替え。曲を聴いているときは、うしろにその曲のジャケットが浮かびます（くっきり（MY PHOTO と同じ解像度）・ドット（VFD 風の粗いドット）を選べます。⚙「表示」の「曲のジャケットを背景に」で カラー（はじめはこれ）・単色（ディスプレイの色）・OFF を選べます。はじめはスペアナが半透明になってジャケットが透けて見えます。「透過しない」も選べます）</dd>
             <dt>時計</dt><dd>⚙「時計・電力・タイマー」タブで、右上の時計を24時間か12時間（AM/PM）に。時報（毎正時のピッ・ピッ・ピッ・ポーン）も同じタブで。目覚ましの画面も同じ表示になります</dd>
             <dt>MY PHOTO</dt><dd>⚙「マイ フォト」タブで自分の写真やロゴを<b>5枚まで</b>登録。1枚ずつ「使う／使わない」を選べて、プレビューで確認できます。画像をタップで差し替え、「消す」は2回押し。スペアナのバーは半透明で、写真が透けて見えます（⚙「表示」の「スペアナを透過／透過しない」で切り替え）</dd>
@@ -4490,7 +4490,7 @@ $('#bkFile').addEventListener('change', async e => {
 });
 
 /* ---------------- a new version is out ---------------- */
-const APP_VER = '20261130200758';                                 // stamped by build.ps1
+const APP_VER = '20261130200908';                                 // stamped by build.ps1
 const updBar = document.createElement('div'); updBar.id = 'updBar'; updBar.hidden = true;
 updBar.innerHTML = '新しいバージョンがあります <button id="updBtn">更新する</button><button id="updLater" aria-label="あとで">×</button>';
 document.body.appendChild(updBar);
