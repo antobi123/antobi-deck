@@ -1008,7 +1008,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
           <button class="chip" data-frame="0">枠なし</button>
           <button class="chip" data-frame="1">楕円の枠で囲む</button>
         </div>
-        <p class="rnote">上のまん中の名前を、銀色の楕円の枠で囲むかどうか。はじめは枠なしで、メッキの文字だけがパネルに浮かびます。</p>
+        <p class="rnote">上のまん中の名前を、銀色の楕円の枠で囲むかどうか。はじめは楕円の枠で囲んだ状態です。「枠なし」にするとメッキの文字だけがパネルに浮かびます。</p>
         <h3 style="margin-top:14px">型番</h3>
         <div class="avrow"><input type="text" id="modelName" maxlength="10" placeholder="ATB-900MJ" aria-label="型番" autocapitalize="characters" style="text-transform:uppercase"><button class="pbtn" id="modelReset" type="button">元に戻す</button></div>
         <p class="rnote">デッキ左上と、オープニング演出の名前の下に出る型番（はじめは ATB-900MJ）。英大文字・数字・「-」「.」「/」で10文字まで（小文字は大文字になります）。</p>
@@ -1222,7 +1222,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
             <dt>今日の音楽</dt><dd>今日聴いた時間・曲数・平均テンポ（BPM）と、1週間分の棒グラフ。毎日21時に、その日の記録が1段目に流れます（その日に1分以上聴いたとき）</dd>
             <dt>設定のバックアップ</dt><dd>「設定を書き出す」で、ラジオのプリセット・表示や音の設定・聴いた曲の履歴を1つのファイルに保存。「設定を読み込む」で元に戻せます。機種変更のときや、友達に同じ設定を渡すときに。入れた曲は含まれません。いまの設定を最初に戻したいだけなら、各タブの一番下の「このタブを最初の設定に戻す」が手軽です</dd>
             <dt>型番</dt><dd>デッキ左上と、オープニング演出に出る型番（はじめは ATB-900MJ）を変えられます。英大文字・数字・「-」「.」「/」で10文字まで。「元に戻す」で ATB-900MJ に戻ります</dd>
-            <dt>名前のまわりの枠</dt><dd>上のまん中の名前を銀色の楕円の枠で囲むかどうか。はじめは「枠なし」で、メッキの文字だけが浮かびます</dd>
+            <dt>名前のまわりの枠</dt><dd>上のまん中の名前を銀色の楕円の枠で囲むかどうか。はじめは「楕円の枠で囲む」。「枠なし」にするとメッキの文字だけが浮かびます</dd>
             <dt>デッキの名前</dt><dd>上のまん中の銀色のエンブレムと、オープニング演出に出る名前を変えられます（10文字まで。はじめは ANTOBi）。「元に戻す」で ANTOBi に戻ります</dd>
             <dt>友達に教える</dt><dd>「友達に教える」でスマホの共有メニューが開き、LINE やメールでアプリのURLを送れます。「URLをコピー」で貼り付け用にも。送られるのはURLだけです</dd>
             <dt>メモ</dt><dd>入れた曲はこの端末の中だけで再生され、どこにも送信されません</dd>
@@ -4490,7 +4490,7 @@ $('#bkFile').addEventListener('change', async e => {
 });
 
 /* ---------------- a new version is out ---------------- */
-const APP_VER = '20261130200908';                                 // stamped by build.ps1
+const APP_VER = '20261130201504';                                 // stamped by build.ps1
 const updBar = document.createElement('div'); updBar.id = 'updBar'; updBar.hidden = true;
 updBar.innerHTML = '新しいバージョンがあります <button id="updBtn">更新する</button><button id="updLater" aria-label="あとで">×</button>';
 document.body.appendChild(updBar);
@@ -5013,9 +5013,9 @@ function setBrand(v, announce){
   bootPx = null; if(announce) flash('NAME  ' + brand, 1200);
 }
 $('#brandName').addEventListener('change', e => setBrand(e.target.value, true));
-var badgeFrame = store.get('badgeFrame', false) === true;          // the oval around the name: off by default
+var badgeFrame = store.get('emblemFrame', true) !== false;        // the oval around the name: on by default (new key, so the old saved "off" is not carried over)
 function setFrame(v, announce){
-  badgeFrame = v; store.set('badgeFrame', v); root.classList.toggle('noframe', !v);
+  badgeFrame = v; if(announce) store.set('emblemFrame', v); root.classList.toggle('noframe', !v);
   document.querySelectorAll('#frameChips .chip').forEach(b => b.setAttribute('aria-pressed', (b.dataset.frame === '1') === v));
   if(announce) flash(v ? 'EMBLEM  FRAME' : 'EMBLEM  NO FRAME', 900);
 }
