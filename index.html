@@ -230,27 +230,33 @@ button:focus-visible{outline:2px solid var(--illum); outline-offset:2px}
   font:700 11px/1 var(--font-print); letter-spacing:.1em; text-shadow:0 0 7px var(--illum);
   display:grid; place-items:center; transition:transform .05s, box-shadow .05s}
 /* ボタンの色 (⚙「表示」): the keys' plastic; the letters keep the key light */
-:root[data-keys="gun"] .k{background:linear-gradient(180deg,#7b808a 0%,#3d414a 40%,#22252b 100%)}
-:root[data-keys="silver"] .k{background:linear-gradient(180deg,#eef0f3 0%,#b3b6bd 40%,#80838a 100%)}
-:root[data-keys="white"] .k{background:linear-gradient(180deg,#ffffff 0%,#e1e2e7 40%,#bdbfc6 100%)}
-:root[data-keys="red"] .k{background:linear-gradient(180deg,#d0545a 0%,#8f1d24 40%,#560c11 100%)}
-:root[data-keys="blue"] .k{background:linear-gradient(180deg,#5a7fc0 0%,#21407c 40%,#0e1d42 100%)}
-:root[data-keys="gold"] .k{background:linear-gradient(180deg,#f3dc95 0%,#b8923c 40%,#7c5c1c 100%)}
-:root[data-keys="pink"] .k{background:linear-gradient(180deg,#f08cb8 0%,#c2427e 40%,#7a1a48 100%)}
-:root[data-keys="purple"] .k{background:linear-gradient(180deg,#9c7ad0 0%,#55308f 40%,#2a1450 100%)}
+:root[data-keys="gun"] .k, :root[data-bar="keys"][data-keys="gun"] .bar{background:linear-gradient(180deg,#7b808a 0%,#3d414a 40%,#22252b 100%)}
+:root[data-keys="silver"] .k, :root[data-bar="keys"][data-keys="silver"] .bar{background:linear-gradient(180deg,#eef0f3 0%,#b3b6bd 40%,#80838a 100%)}
+:root[data-keys="white"] .k, :root[data-bar="keys"][data-keys="white"] .bar{background:linear-gradient(180deg,#ffffff 0%,#e1e2e7 40%,#bdbfc6 100%)}
+:root[data-keys="red"] .k, :root[data-bar="keys"][data-keys="red"] .bar{background:linear-gradient(180deg,#d0545a 0%,#8f1d24 40%,#560c11 100%)}
+:root[data-keys="blue"] .k, :root[data-bar="keys"][data-keys="blue"] .bar{background:linear-gradient(180deg,#5a7fc0 0%,#21407c 40%,#0e1d42 100%)}
+:root[data-keys="gold"] .k, :root[data-bar="keys"][data-keys="gold"] .bar{background:linear-gradient(180deg,#f3dc95 0%,#b8923c 40%,#7c5c1c 100%)}
+:root[data-keys="pink"] .k, :root[data-bar="keys"][data-keys="pink"] .bar{background:linear-gradient(180deg,#f08cb8 0%,#c2427e 40%,#7a1a48 100%)}
+:root[data-keys="purple"] .k, :root[data-bar="keys"][data-keys="purple"] .bar{background:linear-gradient(180deg,#9c7ad0 0%,#55308f 40%,#2a1450 100%)}
 /* クローム: polished plating like the name on the emblem — a mirror band across the middle, a bright rim on top */
-:root[data-keys="chrome"] .k{background:linear-gradient(180deg,#ffffff 0%,#e4e7ec 30%,#9a9ea7 47%,#4a4e57 53%,#9ea2ab 70%,#eef0f3 100%);
+:root[data-keys="chrome"] .k, :root[data-bar="keys"][data-keys="chrome"] .bar{background:linear-gradient(180deg,#ffffff 0%,#e4e7ec 30%,#9a9ea7 47%,#4a4e57 53%,#9ea2ab 70%,#eef0f3 100%);
   box-shadow:0 0 0 1px #55575e, inset 0 1px 0 #fff, inset 0 -1px 0 rgba(255,255,255,.6), 0 3px 0 rgba(0,0,0,.45), 0 4px 6px rgba(0,0,0,.35)}
-:root[data-keys="lav"] .k{background:linear-gradient(180deg,#e4e7f7 0%,#b1b6d4 40%,#8b90b0 100%)}
-:root[data-keys="rose"] .k{background:linear-gradient(180deg,#ecc9d3 0%,#c38a9b 40%,#946170 100%)}
-:root[data-keys="sage"] .k{background:linear-gradient(180deg,#dbe7e2 0%,#a1b8b0 40%,#748d84 100%)}
-:root[data-keys="ivory"] .k{background:linear-gradient(180deg,#fffcf6 0%,#ecdfce 40%,#c9b9a4 100%)}
-:root[data-keys="lemon"] .k{background:linear-gradient(180deg,#f7efb4 0%,#e8db73 40%,#b8aa45 100%)}
+:root[data-keys="lav"] .k, :root[data-bar="keys"][data-keys="lav"] .bar{background:linear-gradient(180deg,#e4e7f7 0%,#b1b6d4 40%,#8b90b0 100%)}
+:root[data-keys="rose"] .k, :root[data-bar="keys"][data-keys="rose"] .bar{background:linear-gradient(180deg,#ecc9d3 0%,#c38a9b 40%,#946170 100%)}
+:root[data-keys="sage"] .k, :root[data-bar="keys"][data-keys="sage"] .bar{background:linear-gradient(180deg,#dbe7e2 0%,#a1b8b0 40%,#748d84 100%)}
+:root[data-keys="ivory"] .k, :root[data-bar="keys"][data-keys="ivory"] .bar{background:linear-gradient(180deg,#fffcf6 0%,#ecdfce 40%,#c9b9a4 100%)}
+:root[data-keys="lemon"] .k, :root[data-bar="keys"][data-keys="lemon"] .bar{background:linear-gradient(180deg,#f7efb4 0%,#e8db73 40%,#b8aa45 100%)}
 :root[data-keys="silver"] .k, :root[data-keys="white"] .k, :root[data-keys="gold"] .k, :root[data-keys="chrome"] .k,
 :root[data-keys="lav"] .k, :root[data-keys="rose"] .k, :root[data-keys="sage"] .k, :root[data-keys="ivory"] .k, :root[data-keys="lemon"] .k{text-shadow:0 0 5px var(--illum), 0 1px 0 rgba(0,0,0,.6), 0 -1px 0 rgba(0,0,0,.35)}
+/* DISC LOAD・SETUP の色 (⚙「表示」): the lit navy (default), or the panel's or the keys' colour */
+:root[data-bar="panel"] .bar, :root[data-bar="keys"] .bar{box-shadow:0 0 0 1px #000, inset 0 1px 0 rgba(255,255,255,.28), 0 3px 0 rgba(0,0,0,.55), 0 4px 6px rgba(0,0,0,.35)}
+:root[data-bar="panel"] .bar{background:linear-gradient(180deg,var(--p1) 0%,var(--p3) 55%,var(--p5) 100%)}
+:root[data-bar="keys"] .bar{background:linear-gradient(180deg,#45464c 0%,#1c1d21 40%,#09090b 100%)}
+:root[data-bar="keys"]:is([data-keys="silver"],[data-keys="white"],[data-keys="gold"],[data-keys="chrome"],[data-keys="lav"],[data-keys="rose"],[data-keys="sage"],[data-keys="ivory"],[data-keys="lemon"]) .bar,
+:root[data-bar="panel"]:is(:not([data-panel]),[data-panel="gold"],[data-panel="white"],[data-panel="turq"],[data-panel="lav"],[data-panel="rose"],[data-panel="sage"],[data-panel="ivory"],[data-panel="lemon"]) .bar{text-shadow:0 0 5px var(--illum), 0 1px 0 rgba(0,0,0,.6), 0 -1px 0 rgba(0,0,0,.35)}
 .k:active{transform:translateY(2px); box-shadow:0 0 0 1px #000, inset 0 1px 0 rgba(255,255,255,.15), 0 1px 0 rgba(0,0,0,.55)}
 .k.on{color:#fff; text-shadow:0 0 6px var(--illum), 0 0 14px var(--illum)}
-.k.oplit, .bar.oplit{box-shadow:0 0 0 1px #000, 0 0 14px var(--illum), 0 0 26px var(--illumglow), inset 0 0 8px var(--illumglow); color:#fff; transition:box-shadow .18s, color .18s}
+.k.oplit, .bar.oplit, :root[data-bar] .bar.oplit{box-shadow:0 0 0 1px #000, 0 0 14px var(--illum), 0 0 26px var(--illumglow), inset 0 0 8px var(--illumglow); color:#fff; transition:box-shadow .18s, color .18s}
 .rk.oplit{box-shadow:0 0 14px var(--illum), 0 0 26px var(--illumglow); transition:box-shadow .18s}
 :root.opkeys .strip{animation:opStrip 1.6s ease-out .3s both}
 @keyframes opStrip{from{clip-path:inset(0 100% 0 0); opacity:.4} to{clip-path:inset(0 0 0 0); opacity:.9}}
@@ -748,6 +754,13 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
           <button class="chip" data-keys="lemon"><span class="sw" style="background:linear-gradient(180deg,#f7efb4,#e8db73 40%,#b8aa45)"></span>レモンイエロー</button>
         </div>
         <p class="rnote">DISP・SRC・1〜6・⏮ ▶ ⏭ などの四角いボタンの色。文字はキー照明の色のまま光ります。</p>
+        <h3 style="margin-top:14px">DISC LOAD・SETUP の色</h3>
+        <div class="chips" id="barChips">
+          <button class="chip" data-bar="lit"><span class="sw" style="background:linear-gradient(180deg,#161e34,#040814);box-shadow:inset 0 0 0 1px var(--illum)"></span>光るネイビー</button>
+          <button class="chip" data-bar="panel"><span class="sw" style="background:linear-gradient(180deg,var(--p1),var(--p3) 55%,var(--p5))"></span>パネルと同じ色</button>
+          <button class="chip" data-bar="keys"><span class="sw" style="background:linear-gradient(180deg,#45464c,#1c1d21 40%,#09090b)"></span>ボタンと同じ色</button>
+        </div>
+        <p class="rnote">上の左右の「▲ DISC LOAD」「SETUP ⚙」の色。はじめは「光るネイビー」（いままでの色）。「パネルと同じ色」「ボタンと同じ色」にすると、パネルやボタンの色を変えたときに一緒に変わります。文字はキー照明の色のまま光ります。</p>
       </section>
       <section data-tab="look">
         <h3>スペアナ</h3>
@@ -1227,6 +1240,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
             <dt>👁（SETUP の右上）</dt><dd>押している間だけ SETUP が透けて、うしろのデッキが見えます。色を変えたら👁を押して、似合うか確かめて</dd>
             <dt>パネルの色</dt><dd>本体の色（VOLUME・SEEK のボタン、左右の楕円の縁、ANTOBi のバッジも同じ色味に）。シルバー・ブラック・ガンメタ・ゴールド・パールホワイト・メタリックレッド・メタリックブルー・メタリックピンク・ターコイズブルー・カーボン・ラベンダー・ローズ・セージグリーン・アイボリー・レモンイエロー（やさしいパステル調）</dd>
             <dt>ボタンの色</dt><dd>DISP・SRC・1〜6・⏮ ▶ ⏭ などの四角いボタンの色。ブラック（はじめはこれ）・ガンメタ・シルバー・ホワイト・レッド・ブルー・ゴールド・クローム（上のエンブレムの文字と同じメッキ調）・ピンク・パープル・ラベンダー・ローズ・セージグリーン・アイボリー・レモンイエロー（パネルと同じパステル調）。文字はキー照明の色で光ります</dd>
+            <dt>DISC LOAD・SETUP の色</dt><dd>上の左右の「▲ DISC LOAD」「SETUP ⚙」の色。光るネイビー（はじめはこれ・いままでの色）・パネルと同じ色・ボタンと同じ色から選べます。パネルやボタンの色を変えると一緒に変わり、文字はキー照明の色で光ります</dd>
             <dt>スペアナ</dt><dd>10種類。BAR（バー）・CENTER（センター対称）・PEAK（ピーク点）・L/R METER（レベルメーター）・SCOPE（オシロスコープ）・WATERFALL（滝）・RING（リング）・MOUNTAIN（山なみ）・NEEDLE（針のメーター）・SPARK（火花）。SPECTRUM の画面に出ます。DISC 中は 6 ボタンでも順に切り替え。曲を聴いているときは、うしろにその曲のジャケットが浮かびます（くっきり（MY PHOTO と同じ解像度）・ドット（VFD 風の粗いドット）を選べます。⚙「表示」の「曲のジャケットを背景に」で カラー（はじめはこれ）・単色（ディスプレイの色）・OFF を選べます。はじめはスペアナが半透明になってジャケットが透けて見えます。「透過しない」も選べます）</dd>
             <dt>時計</dt><dd>⚙「時計・電池」タブで、右上の時計を24時間か12時間（AM/PM）に。時報（毎正時のピッ・ピッ・ピッ・ポーン）も同じタブで。目覚ましの画面も同じ表示になります</dd>
             <dt>MY PHOTO</dt><dd>⚙「マイ フォト」タブで自分の写真やロゴを<b>5枚まで</b>登録。1枚ずつ「使う／使わない」を選べて、プレビューで確認できます。画像をタップで差し替え、「消す」は2回押し。スペアナのバーは半透明で、写真が透けて見えます（⚙「表示」の「スペアナを透過／透過しない」で切り替え）</dd>
@@ -3455,7 +3469,7 @@ var petName = String(store.get('petName', '') || '').slice(0, 10);
 /* ---------------- このタブを最初の設定に戻す: each settings tab gets a reset (two taps). Songs, playlists, photos, radio presets,
    birthdays, the bond and the records are kept; only that tab's settings go back to how they came. ---------------- */
 const RESET_KEYS = {
-  look: ['skin2', 'order', 'dcolor', 'panel', 'spec', 'illum', 'ring', 'pulse', 'statPos', 'jacket', 'jkSee', 'jkRes', 'keys'],
+  look: ['skin2', 'order', 'dcolor', 'panel', 'spec', 'illum', 'ring', 'pulse', 'statPos', 'jacket', 'jkSee', 'jkRes', 'keys', 'barCol'],
   chara: ['pet', 'costume', 'wxwear', 'petName', 'ride', 'duo'],
   sound: ['eq', 'xfade', 'norm2', 'boost', 'beep2', 'beepVol', 'autoResume', 'autoStart', 'svc', 'loud'],
   night: ['clock12', 'chime', 'eco2', 'battAuto', 'alarmDim', 'alarmSrc', 'sleepSt', 'alarmSt'],
@@ -4112,6 +4126,16 @@ function setPanel(p, announce){
 }
 document.querySelectorAll('#panelChips .chip').forEach(b => b.addEventListener('click', () => setPanel(b.dataset.panel, true)));
 setPanel(panel, false);
+/* DISC LOAD・SETUP の色: lit navy (default), the panel's colour or the keys' colour */
+var barCol = store.get('barCol', 'lit'); if(!['lit', 'panel', 'keys'].includes(barCol)) barCol = 'lit';
+function setBar(v, announce){
+  barCol = v; store.set('barCol', v);
+  if(v === 'lit') delete root.dataset.bar; else root.dataset.bar = v;
+  document.querySelectorAll('#barChips .chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.bar === v));
+  if(announce) flash('LOAD/SETUP  ' + ({lit: 'LIT NAVY', panel: 'PANEL COLOR', keys: 'KEY COLOR'})[v], 900);
+}
+document.querySelectorAll('#barChips .chip').forEach(b => b.addEventListener('click', () => setBar(b.dataset.bar, true)));
+setBar(barCol, false);
 /* コーデ: one tap sets the panel, the keys and the light together */
 const COORD_NAME = {classic: 'CLASSIC', midnight: 'MIDNIGHT', racing: 'RACING', luxury: 'LUXURY', chrome: 'CHROME', miami: 'MIAMI', lav: 'LAVENDER', rose: 'ROSE', sage: 'SAGE', milktea: 'MILK TEA', lemon: 'LEMON SODA'};
 document.querySelectorAll('#coordChips .chip').forEach(b => b.addEventListener('click', () => {
@@ -4590,7 +4614,7 @@ $('#bkFile').addEventListener('change', async e => {
 });
 
 /* ---------------- a new version is out ---------------- */
-const APP_VER = '20261130210742';                                 // stamped by build.ps1
+const APP_VER = '20261130222846';                                 // stamped by build.ps1
 const updBar = document.createElement('div'); updBar.id = 'updBar'; updBar.hidden = true;
 updBar.innerHTML = '新しいバージョンがあります <button id="updBtn">更新する</button><button id="updLater" aria-label="あとで">×</button>';
 document.body.appendChild(updBar);
