@@ -237,7 +237,13 @@ button:focus-visible{outline:2px solid var(--illum); outline-offset:2px}
 /* クローム: polished plating like the name on the emblem — a mirror band across the middle, a bright rim on top */
 :root[data-keys="chrome"] .k{background:linear-gradient(180deg,#ffffff 0%,#e4e7ec 30%,#9a9ea7 47%,#4a4e57 53%,#9ea2ab 70%,#eef0f3 100%);
   box-shadow:0 0 0 1px #55575e, inset 0 1px 0 #fff, inset 0 -1px 0 rgba(255,255,255,.6), 0 3px 0 rgba(0,0,0,.45), 0 4px 6px rgba(0,0,0,.35)}
-:root[data-keys="silver"] .k, :root[data-keys="white"] .k, :root[data-keys="gold"] .k, :root[data-keys="chrome"] .k{text-shadow:0 0 5px var(--illum), 0 1px 0 rgba(0,0,0,.6), 0 -1px 0 rgba(0,0,0,.35)}
+:root[data-keys="lav"] .k{background:linear-gradient(180deg,#e4e7f7 0%,#b1b6d4 40%,#8b90b0 100%)}
+:root[data-keys="rose"] .k{background:linear-gradient(180deg,#ecc9d3 0%,#c38a9b 40%,#946170 100%)}
+:root[data-keys="sage"] .k{background:linear-gradient(180deg,#dbe7e2 0%,#a1b8b0 40%,#748d84 100%)}
+:root[data-keys="ivory"] .k{background:linear-gradient(180deg,#fffcf6 0%,#ecdfce 40%,#c9b9a4 100%)}
+:root[data-keys="lemon"] .k{background:linear-gradient(180deg,#f7efb4 0%,#e8db73 40%,#b8aa45 100%)}
+:root[data-keys="silver"] .k, :root[data-keys="white"] .k, :root[data-keys="gold"] .k, :root[data-keys="chrome"] .k,
+:root[data-keys="lav"] .k, :root[data-keys="rose"] .k, :root[data-keys="sage"] .k, :root[data-keys="ivory"] .k, :root[data-keys="lemon"] .k{text-shadow:0 0 5px var(--illum), 0 1px 0 rgba(0,0,0,.6), 0 -1px 0 rgba(0,0,0,.35)}
 .k:active{transform:translateY(2px); box-shadow:0 0 0 1px #000, inset 0 1px 0 rgba(255,255,255,.15), 0 1px 0 rgba(0,0,0,.55)}
 .k.on{color:#fff; text-shadow:0 0 6px var(--illum), 0 0 14px var(--illum)}
 .k.oplit, .bar.oplit{box-shadow:0 0 0 1px #000, 0 0 14px var(--illum), 0 0 26px var(--illumglow), inset 0 0 8px var(--illumglow); color:#fff; transition:box-shadow .18s, color .18s}
@@ -664,6 +670,11 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
         <div class="chips" id="clubChips">
           <button class="chip" data-clubc="std"><span class="sw" style="background:linear-gradient(0deg,#5ff6e6 0 40%,#ffa24a 40% 46%,#021311 46%)"></span>標準</button>
           <button class="chip" data-clubc="purple"><span class="sw" style="background:linear-gradient(0deg,#4fb4ff 0 40%,#ff3fd0 40% 46%,#0c0218 46%)"></span>パープル</button>
+          <button class="chip" data-keys="lav"><span class="sw" style="background:linear-gradient(180deg,#e4e7f7,#b1b6d4 40%,#8b90b0)"></span>ラベンダー</button>
+          <button class="chip" data-keys="rose"><span class="sw" style="background:linear-gradient(180deg,#ecc9d3,#c38a9b 40%,#946170)"></span>ローズ</button>
+          <button class="chip" data-keys="sage"><span class="sw" style="background:linear-gradient(180deg,#dbe7e2,#a1b8b0 40%,#748d84)"></span>セージグリーン</button>
+          <button class="chip" data-keys="ivory"><span class="sw" style="background:linear-gradient(180deg,#fffcf6,#ecdfce 40%,#c9b9a4)"></span>アイボリー</button>
+          <button class="chip" data-keys="lemon"><span class="sw" style="background:linear-gradient(180deg,#f7efb4,#e8db73 40%,#b8aa45)"></span>レモンイエロー</button>
           <button class="chip" data-clubc="blue"><span class="sw" style="background:linear-gradient(0deg,#9fe8ff 0 40%,#3f7bff 40% 46%,#020a24 46%)"></span>ブルー</button>
           <button class="chip" data-clubc="red"><span class="sw" style="background:linear-gradient(0deg,#ffd24f 0 40%,#ff3a3a 40% 46%,#1a0204 46%)"></span>レッド</button>
           <button class="chip" data-clubc="green"><span class="sw" style="background:linear-gradient(0deg,#c8ff7a 0 40%,#20d98a 40% 46%,#01140c 46%)"></span>グリーン</button>
@@ -1171,7 +1182,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
             <dt>並び替え</dt><dd>ディスプレイ右上の「並び替え」。一番上の柄が最初の柄になります</dd>
             <dt>ディスプレイの色</dt><dd>標準・パープル・ブルー・レッド・グリーン。全部の柄の色が変わります</dd>
             <dt>パネルの色</dt><dd>本体の色（VOLUME・SEEK のボタン、左右の楕円の縁、ANTOBi のバッジも同じ色味に）。シルバー・ブラック・ガンメタ・ゴールド・パールホワイト・メタリックレッド・メタリックブルー・メタリックピンク・ターコイズブルー・カーボン・ラベンダー・ローズ・セージグリーン・アイボリー・レモンイエロー（やさしいパステル調）</dd>
-            <dt>ボタンの色</dt><dd>DISP・SRC・1〜6・⏮ ▶ ⏭ などの四角いボタンの色。ブラック（はじめはこれ）・ガンメタ・シルバー・ホワイト・レッド・ブルー・ゴールド・クローム（上のエンブレムの文字と同じメッキ調）・ピンク・パープル。文字はキー照明の色で光ります</dd>
+            <dt>ボタンの色</dt><dd>DISP・SRC・1〜6・⏮ ▶ ⏭ などの四角いボタンの色。ブラック（はじめはこれ）・ガンメタ・シルバー・ホワイト・レッド・ブルー・ゴールド・クローム（上のエンブレムの文字と同じメッキ調）・ピンク・パープル・ラベンダー・ローズ・セージグリーン・アイボリー・レモンイエロー（パネルと同じパステル調）。文字はキー照明の色で光ります</dd>
             <dt>スペアナ</dt><dd>10種類。BAR（バー）・CENTER（センター対称）・PEAK（ピーク点）・L/R METER（レベルメーター）・SCOPE（オシロスコープ）・WATERFALL（滝）・RING（リング）・MOUNTAIN（山なみ）・NEEDLE（針のメーター）・SPARK（火花）。SPECTRUM の画面に出ます。DISC 中は 6 ボタンでも順に切り替え。曲を聴いているときは、うしろにその曲のジャケットが浮かびます（くっきり（MY PHOTO と同じ解像度）・ドット（VFD 風の粗いドット）を選べます。⚙「表示」の「曲のジャケットを背景に」で カラー（はじめはこれ）・単色（ディスプレイの色）・OFF を選べます。はじめはスペアナが半透明になってジャケットが透けて見えます。「透過しない」も選べます）</dd>
             <dt>時計</dt><dd>⚙「時計・電力・タイマー」タブで、右上の時計を24時間か12時間（AM/PM）に。時報（毎正時のピッ・ピッ・ピッ・ポーン）も同じタブで。目覚ましの画面も同じ表示になります</dd>
             <dt>MY PHOTO</dt><dd>⚙「マイ フォト」タブで自分の写真やロゴを<b>5枚まで</b>登録。1枚ずつ「使う／使わない」を選べて、プレビューで確認できます。画像をタップで差し替え、「消す」は2回押し。スペアナのバーは半透明で、写真が透けて見えます（⚙「表示」の「スペアナを透過／透過しない」で切り替え）</dd>
@@ -4023,13 +4034,13 @@ function setDColor(c, announce){
 document.querySelectorAll('#clubChips .chip').forEach(b => b.addEventListener('click', () => setDColor(b.dataset.clubc, true)));
 setDColor(dcolor, false);
 /* ボタンの色: the keys' plastic (black by default) */
-const KEYCOLS = ['black', 'gun', 'silver', 'white', 'red', 'blue', 'gold', 'chrome', 'pink', 'purple'];
+const KEYCOLS = ['black', 'gun', 'silver', 'white', 'red', 'blue', 'gold', 'chrome', 'pink', 'purple', 'lav', 'rose', 'sage', 'ivory', 'lemon'];
 let keysCol = store.get('keys', 'black'); if(!KEYCOLS.includes(keysCol)) keysCol = 'black';
 function setKeys(c, announce){
   keysCol = c; store.set('keys', c);
   if(c === 'black') delete root.dataset.keys; else root.dataset.keys = c;
   document.querySelectorAll('#keysChips .chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.keys === c));
-  if(announce) flash('KEYS  ' + ({black: 'BLACK', gun: 'GUNMETAL', silver: 'SILVER', white: 'WHITE', red: 'RED', blue: 'BLUE', gold: 'GOLD', chrome: 'CHROME', pink: 'PINK', purple: 'PURPLE'})[c], 900);
+  if(announce) flash('KEYS  ' + ({black: 'BLACK', gun: 'GUNMETAL', silver: 'SILVER', white: 'WHITE', red: 'RED', blue: 'BLUE', gold: 'GOLD', chrome: 'CHROME', pink: 'PINK', purple: 'PURPLE', lav: 'LAVENDER', rose: 'ROSE', sage: 'SAGE GREEN', ivory: 'IVORY', lemon: 'LEMON YELLOW'})[c], 900);
 }
 document.querySelectorAll('#keysChips .chip').forEach(b => b.addEventListener('click', () => setKeys(b.dataset.keys, true)));
 setKeys(keysCol, false);
@@ -4515,7 +4526,7 @@ $('#bkFile').addEventListener('change', async e => {
 });
 
 /* ---------------- a new version is out ---------------- */
-const APP_VER = '20261130203133';                                 // stamped by build.ps1
+const APP_VER = '20261130203302';                                 // stamped by build.ps1
 const updBar = document.createElement('div'); updBar.id = 'updBar'; updBar.hidden = true;
 updBar.innerHTML = '新しいバージョンがあります <button id="updBtn">更新する</button><button id="updLater" aria-label="あとで">×</button>';
 document.body.appendChild(updBar);
