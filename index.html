@@ -111,6 +111,22 @@ button:focus-visible{outline:2px solid var(--illum); outline-offset:2px}
 :root[data-panel="red"]{ --p1:#e0787c; --p2:#b8333a; --p3:#8c1a21; --p4:#a8282f; --p5:#5a0d12; --w1:#f2a3a6; --w2:#c43e45; --w3:#8a1a20; --w4:#560b10;
   --b1:#f6b3b6; --b2:#b8333a; --b3:#e0787c; --btext:#fff4f4; --ring:#f2a3a6; --r1:#5a0d12; --r2:#f8c2c4; --r3:#c84a51; --r4:#560b10; --rtext:#3a0a0e;
   --ltext:#fbe9ea; --lshadow:rgba(0,0,0,.45) }
+/* pastel set: ラベンダー・ローズ・セージ・アイボリー・レモン (soft, like a smart-key cover) */
+:root[data-panel="lav"]{ --p1:#e4e7f7; --p2:#c9cde8; --p3:#b1b6d4; --p4:#bfc4df; --p5:#8b90b0; --w1:#f1f2fb; --w2:#cdd1ea; --w3:#aab0d0; --w4:#7f84a5;
+  --b1:#f4f5fc; --b2:#b1b6d4; --b3:#e4e7f7; --btext:#262a45; --ring:#eef0fa; --r1:#7f84a5; --r2:#f4f5fc; --r3:#c9cde8; --r4:#747999; --rtext:#262a45;
+  --ltext:#262a45; --lshadow:rgba(255,255,255,.55) }
+:root[data-panel="rose"]{ --p1:#ecc9d3; --p2:#d6a6b4; --p3:#c38a9b; --p4:#cd98a8; --p5:#946170; --w1:#f6dfe6; --w2:#d9abb9; --w3:#bb8394; --w4:#87596a;
+  --b1:#f8e6ec; --b2:#c38a9b; --b3:#ecc9d3; --btext:#3a1c26; --ring:#f6dfe6; --r1:#87596a; --r2:#f8e6ec; --r3:#d6a6b4; --r4:#7b5060; --rtext:#3a1c26;
+  --ltext:#3a1c26; --lshadow:rgba(255,255,255,.5) }
+:root[data-panel="sage"]{ --p1:#dbe7e2; --p2:#bccfc7; --p3:#a1b8b0; --p4:#afc4bc; --p5:#748d84; --w1:#ecf3f0; --w2:#c1d3cc; --w3:#9bb3aa; --w4:#6a8279;
+  --b1:#f0f6f3; --b2:#a1b8b0; --b3:#dbe7e2; --btext:#1d2e28; --ring:#ecf3f0; --r1:#6a8279; --r2:#f0f6f3; --r3:#bccfc7; --r4:#617870; --rtext:#1d2e28;
+  --ltext:#1d2e28; --lshadow:rgba(255,255,255,.55) }
+:root[data-panel="ivory"]{ --p1:#fbf6ee; --p2:#f2e9dc; --p3:#ecdfce; --p4:#efe4d5; --p5:#c9b9a4; --w1:#fffcf6; --w2:#f1e8da; --w3:#e1d2be; --w4:#b9a891;
+  --b1:#fffcf6; --b2:#e6d7c3; --b3:#fbf6ee; --btext:#3a3022; --ring:#fffcf6; --r1:#b9a891; --r2:#fffcf6; --r3:#efe4d5; --r4:#a99881; --rtext:#3a3022;
+  --ltext:#3a3022; --lshadow:rgba(255,255,255,.75) }
+:root[data-panel="lemon"]{ --p1:#f7efb4; --p2:#efe28e; --p3:#e8db73; --p4:#ecdf82; --p5:#b8aa45; --w1:#fbf6d2; --w2:#eee293; --w3:#d9cb62; --w4:#a89a3a;
+  --b1:#fcf8da; --b2:#e8db73; --b3:#f7efb4; --btext:#3a3410; --ring:#fbf6d2; --r1:#a89a3a; --r2:#fcf8da; --r3:#efe28e; --r4:#978a30; --rtext:#3a3410;
+  --ltext:#3a3410; --lshadow:rgba(255,255,255,.55) }
 /* ---------- body ---------- */
 .plate{inset:0; border-radius:30px 30px 36px 36px;
   background:
@@ -666,6 +682,11 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
           <button class="chip" data-panel="pink"><span class="sw" style="background:linear-gradient(180deg,#ffd3e6,#d9679c 55%,#9e3a6c)"></span>メタリックピンク</button>
           <button class="chip" data-panel="turq"><span class="sw" style="background:linear-gradient(180deg,#b9f3ee,#22a99f 55%,#0f6b66)"></span>ターコイズブルー</button>
           <button class="chip" data-panel="carbon"><span class="sw" style="background:repeating-linear-gradient(45deg,rgba(255,255,255,.12) 0 2px,transparent 2px 4px),linear-gradient(180deg,#3a3b40,#0e0f11)"></span>カーボン</button>
+          <button class="chip" data-panel="lav"><span class="sw" style="background:linear-gradient(180deg,#e4e7f7,#b1b6d4 55%,#8b90b0)"></span>ラベンダー</button>
+          <button class="chip" data-panel="rose"><span class="sw" style="background:linear-gradient(180deg,#ecc9d3,#c38a9b 55%,#946170)"></span>ローズ</button>
+          <button class="chip" data-panel="sage"><span class="sw" style="background:linear-gradient(180deg,#dbe7e2,#a1b8b0 55%,#748d84)"></span>セージグリーン</button>
+          <button class="chip" data-panel="ivory"><span class="sw" style="background:linear-gradient(180deg,#fbf6ee,#ecdfce 55%,#c9b9a4)"></span>アイボリー</button>
+          <button class="chip" data-panel="lemon"><span class="sw" style="background:linear-gradient(180deg,#f7efb4,#e8db73 55%,#b8aa45)"></span>レモンイエロー</button>
         </div>
         <h3 style="margin-top:14px">ボタンの色</h3>
         <div class="chips" id="keysChips">
@@ -1149,7 +1170,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
             <dt>通信・電池の小窓</dt><dd>電波・Wi-Fi・電池の表示をどこに出すか。ボタンの絵が置き場所です（画面の中・右・左・右（電池が上）・左（電池が上）・電波 左／電池 右・電波 右／電池 左・表示しない）。「右」「左」は、電波と Wi-Fi が上の角、電池が下の角に分かれます。「電池が上」はその上下が逆です</dd>
             <dt>並び替え</dt><dd>ディスプレイ右上の「並び替え」。一番上の柄が最初の柄になります</dd>
             <dt>ディスプレイの色</dt><dd>標準・パープル・ブルー・レッド・グリーン。全部の柄の色が変わります</dd>
-            <dt>パネルの色</dt><dd>本体の色（VOLUME・SEEK のボタン、左右の楕円の縁、ANTOBi のバッジも同じ色味に）。シルバー・ブラック・ガンメタ・ゴールド・パールホワイト・メタリックレッド・メタリックブルー・メタリックピンク・ターコイズブルー・カーボン</dd>
+            <dt>パネルの色</dt><dd>本体の色（VOLUME・SEEK のボタン、左右の楕円の縁、ANTOBi のバッジも同じ色味に）。シルバー・ブラック・ガンメタ・ゴールド・パールホワイト・メタリックレッド・メタリックブルー・メタリックピンク・ターコイズブルー・カーボン・ラベンダー・ローズ・セージグリーン・アイボリー・レモンイエロー（やさしいパステル調）</dd>
             <dt>ボタンの色</dt><dd>DISP・SRC・1〜6・⏮ ▶ ⏭ などの四角いボタンの色。ブラック（はじめはこれ）・ガンメタ・シルバー・ホワイト・レッド・ブルー・ゴールド・クローム（上のエンブレムの文字と同じメッキ調）・ピンク・パープル。文字はキー照明の色で光ります</dd>
             <dt>スペアナ</dt><dd>10種類。BAR（バー）・CENTER（センター対称）・PEAK（ピーク点）・L/R METER（レベルメーター）・SCOPE（オシロスコープ）・WATERFALL（滝）・RING（リング）・MOUNTAIN（山なみ）・NEEDLE（針のメーター）・SPARK（火花）。SPECTRUM の画面に出ます。DISC 中は 6 ボタンでも順に切り替え。曲を聴いているときは、うしろにその曲のジャケットが浮かびます（くっきり（MY PHOTO と同じ解像度）・ドット（VFD 風の粗いドット）を選べます。⚙「表示」の「曲のジャケットを背景に」で カラー（はじめはこれ）・単色（ディスプレイの色）・OFF を選べます。はじめはスペアナが半透明になってジャケットが透けて見えます。「透過しない」も選べます）</dd>
             <dt>時計</dt><dd>⚙「時計・電力・タイマー」タブで、右上の時計を24時間か12時間（AM/PM）に。時報（毎正時のピッ・ピッ・ピッ・ポーン）も同じタブで。目覚ましの画面も同じ表示になります</dd>
@@ -4013,13 +4034,13 @@ function setKeys(c, announce){
 document.querySelectorAll('#keysChips .chip').forEach(b => b.addEventListener('click', () => setKeys(b.dataset.keys, true)));
 setKeys(keysCol, false);
 /* panel colour: the deck's body (silver by default) */
-const PANELS = ['silver', 'black', 'gun', 'gold', 'white', 'red', 'blue', 'pink', 'turq', 'carbon'];
+const PANELS = ['silver', 'black', 'gun', 'gold', 'white', 'red', 'blue', 'pink', 'turq', 'carbon', 'lav', 'rose', 'sage', 'ivory', 'lemon'];
 let panel = store.get('panel', 'silver'); if(!PANELS.includes(panel)) panel = 'silver';
 function setPanel(p, announce){
   panel = p; store.set('panel', p);
   if(p === 'silver') delete root.dataset.panel; else root.dataset.panel = p;
   document.querySelectorAll('#panelChips .chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.panel === p));
-  if(announce) flash('PANEL  ' + ({silver: 'SILVER', black: 'BLACK', gun: 'GUNMETAL', gold: 'GOLD', white: 'PEARL WHITE', red: 'RED', blue: 'BLUE', pink: 'PINK', turq: 'TURQUOISE', carbon: 'CARBON'})[p], 900);
+  if(announce) flash('PANEL  ' + ({silver: 'SILVER', black: 'BLACK', gun: 'GUNMETAL', gold: 'GOLD', white: 'PEARL WHITE', red: 'RED', blue: 'BLUE', pink: 'PINK', turq: 'TURQUOISE', carbon: 'CARBON', lav: 'LAVENDER', rose: 'ROSE', sage: 'SAGE GREEN', ivory: 'IVORY', lemon: 'LEMON YELLOW'})[p], 900);
 }
 document.querySelectorAll('#panelChips .chip').forEach(b => b.addEventListener('click', () => setPanel(b.dataset.panel, true)));
 setPanel(panel, false);
@@ -4494,7 +4515,7 @@ $('#bkFile').addEventListener('change', async e => {
 });
 
 /* ---------------- a new version is out ---------------- */
-const APP_VER = '20261130202433';                                 // stamped by build.ps1
+const APP_VER = '20261130203133';                                 // stamped by build.ps1
 const updBar = document.createElement('div'); updBar.id = 'updBar'; updBar.hidden = true;
 updBar.innerHTML = '新しいバージョンがあります <button id="updBtn">更新する</button><button id="updLater" aria-label="あとで">×</button>';
 document.body.appendChild(updBar);
