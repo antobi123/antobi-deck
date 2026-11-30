@@ -698,11 +698,15 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
           <button class="chip" data-jk="mono">単色</button>
           <button class="chip" data-jk="off">OFF</button>
         </div>
+        <div class="chips" id="jkResChips" style="margin-top:8px">
+          <button class="chip" data-res="sharp">くっきり（MY PHOTO と同じ）</button>
+          <button class="chip" data-res="dot">ドット（VFD 風）</button>
+        </div>
         <div class="chips" id="jkSeeChips" style="margin-top:8px">
           <button class="chip" data-see="1">スペアナを透過</button>
           <button class="chip" data-see="0">透過しない</button>
         </div>
-        <p class="rnote">曲を聴いているとき、SPECTRUM の画面のうしろに、その曲のジャケット（曲ファイルに入っている画像）を、MY PHOTO と同じくらいくっきり表示します。カラーはジャケット本来の色、単色はディスプレイの色に染めて表示します。「スペアナを透過」（はじめはこれ）にすると、スペアナのバーが半透明になって、バーの向こうにもジャケットが透けて見えます（MY PHOTO の画面の写真も同じように透けます）。低音に合わせて少し明るくなります。ジャケットの無い曲やラジオでは出ません。</p>
+        <p class="rnote">曲を聴いているとき、SPECTRUM の画面のうしろに、その曲のジャケット（曲ファイルに入っている画像）を表示します。「くっきり」（はじめはこれ）は MY PHOTO と同じ解像度、「ドット」は粗いドットで VFD らしく。カラーはジャケット本来の色、単色はディスプレイの色に染めて表示します。「スペアナを透過」（はじめはこれ）にすると、スペアナのバーが半透明になって、バーの向こうにもジャケットが透けて見えます（MY PHOTO の画面の写真も同じように透けます）。低音に合わせて少し明るくなります。ジャケットの無い曲やラジオでは出ません。</p>
       </section>
       <section data-tab="look">
         <h3>キー照明</h3>
@@ -1143,7 +1147,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
             <dt>ディスプレイの色</dt><dd>標準・パープル・ブルー・レッド・グリーン。全部の柄の色が変わります</dd>
             <dt>ボタンの色</dt><dd>DISP・SRC・1〜6・⏮ ▶ ⏭ などの四角いボタンの色。ブラック（はじめはこれ）・ガンメタ・シルバー・ホワイト・レッド・ブルー・ゴールド・クローム（上のエンブレムの文字と同じメッキ調）。文字はキー照明の色で光ります</dd>
             <dt>パネルの色</dt><dd>本体の色（VOLUME・SEEK のボタン、左右の楕円の縁、ANTOBi のバッジも同じ色味に）。シルバー・ブラック・ガンメタ・ゴールド・パールホワイト・メタリックレッド・メタリックブルー・メタリックピンク・ターコイズブルー・カーボン</dd>
-            <dt>スペアナ</dt><dd>10種類。BAR（バー）・CENTER（センター対称）・PEAK（ピーク点）・L/R METER（レベルメーター）・SCOPE（オシロスコープ）・WATERFALL（滝）・RING（リング）・MOUNTAIN（山なみ）・NEEDLE（針のメーター）・SPARK（火花）。SPECTRUM の画面に出ます。DISC 中は 6 ボタンでも順に切り替え。曲を聴いているときは、うしろにその曲のジャケットが浮かびます（⚙「表示」の「曲のジャケットを背景に」で カラー（はじめはこれ）・単色（ディスプレイの色）・OFF を選べます。はじめはスペアナが半透明になってジャケットが透けて見えます。「透過しない」も選べます）</dd>
+            <dt>スペアナ</dt><dd>10種類。BAR（バー）・CENTER（センター対称）・PEAK（ピーク点）・L/R METER（レベルメーター）・SCOPE（オシロスコープ）・WATERFALL（滝）・RING（リング）・MOUNTAIN（山なみ）・NEEDLE（針のメーター）・SPARK（火花）。SPECTRUM の画面に出ます。DISC 中は 6 ボタンでも順に切り替え。曲を聴いているときは、うしろにその曲のジャケットが浮かびます（くっきり（MY PHOTO と同じ解像度）・ドット（VFD 風の粗いドット）を選べます。⚙「表示」の「曲のジャケットを背景に」で カラー（はじめはこれ）・単色（ディスプレイの色）・OFF を選べます。はじめはスペアナが半透明になってジャケットが透けて見えます。「透過しない」も選べます）</dd>
             <dt>時計</dt><dd>⚙「時計・電力・タイマー」タブで、右上の時計を24時間か12時間（AM/PM）に。時報（毎正時のピッ・ピッ・ピッ・ポーン）も同じタブで。目覚ましの画面も同じ表示になります</dd>
             <dt>MY PHOTO</dt><dd>⚙「マイ フォト」タブで自分の写真やロゴを<b>5枚まで</b>登録。1枚ずつ「使う／使わない」を選べて、プレビューで確認できます。画像をタップで差し替え、「消す」は2回押し。スペアナのバーは半透明で、写真が透けて見えます（⚙「表示」の「スペアナを透過／透過しない」で切り替え）</dd>
             <dt>ILLUMI</dt><dd>キー照明の色。VOLUME・SEEK の矢印や、左右の楕円の光るリングもこの色になります（リングは下の「左右の楕円のリング」で「光る」にしたとき）。BLUE・GREEN・RED・AMBER・PINK・PURPLE・AQUA・WHITE・YELLOW の9色と、色がゆっくり移り変わる RANDOM。<b>OFF</b> にするとキーの光が消え、文字はグレーで読めます（光る線やリングも消灯）。押すたびに次の色へ。⚙「表示」からも選べます。<b>AUTO</b> は時間帯で色が変わります（5〜9時 白、9〜16時 青、16〜19時 アンバー、夜は赤）</dd>
@@ -2487,9 +2491,10 @@ function drawJacket(url, over){
   if(jk.url !== url){ jk.url = url; jk.key = ''; jk.img = new Image(); jk.img.src = url; }
   if(!(jk.img.complete && jk.img.naturalWidth)) return false;
   const color = jacketMode === 'color';
-  if(jk.key !== url + C.lit + jacketMode){                       // sharp like MY PHOTO (up to 512 px), in its own colours or the tube colour
-    jk.key = url + C.lit + jacketMode; const x = jk.cv.getContext('2d');
-    const n = Math.max(64, Math.min(512, jk.img.naturalWidth, jk.img.naturalHeight)); jk.cv.width = jk.cv.height = n;
+  const dots = jkRes === 'dot';
+  if(jk.key !== url + C.lit + jacketMode + jkRes){                // くっきり: sharp like MY PHOTO (up to 512 px); ドット: 48 x 48 dots like the VFD
+    jk.key = url + C.lit + jacketMode + jkRes; const x = jk.cv.getContext('2d');
+    const n = dots ? 48 : Math.max(64, Math.min(512, jk.img.naturalWidth, jk.img.naturalHeight)); jk.cv.width = jk.cv.height = n;
     x.imageSmoothingEnabled = true; x.imageSmoothingQuality = 'high';
     const iw = jk.img.naturalWidth, ih = jk.img.naturalHeight, s = Math.min(iw, ih);
     x.filter = color ? 'saturate(1.15) contrast(1.1)' : 'grayscale(1) contrast(1.25)'; x.drawImage(jk.img, (iw - s)/2, (ih - s)/2, s, s, 0, 0, n, n); x.filter = 'none';
@@ -2498,7 +2503,7 @@ function drawJacket(url, over){
   }
   const st = bands(16), bass = (st.v[0] + st.v[1] + st.v[2])/3; jk.pulse += (bass - jk.pulse)*.15;
   const sz = H - 22, x0 = (W - sz)/2, y0 = 4;                           // the same size and place as a MY PHOTO picture
-  g.save(); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high'; g.globalAlpha = over ? .5 + jk.pulse*.15 : (color ? .45 : .38) + jk.pulse*.25; g.drawImage(jk.cv, x0, y0, sz, sz); g.restore();
+  g.save(); g.imageSmoothingEnabled = !dots; g.imageSmoothingQuality = 'high'; g.globalAlpha = over ? .5 + jk.pulse*.15 : (color ? .45 : .38) + jk.pulse*.25; g.drawImage(jk.cv, x0, y0, sz, sz); g.restore();
   return true;
 }
 function setJacket(v, announce){
@@ -2507,6 +2512,13 @@ function setJacket(v, announce){
 }
 document.querySelectorAll('#jacketChips .chip').forEach(b => b.addEventListener('click', () => setJacket(b.dataset.jk, true)));
 setJacket(jacketMode, false);
+var jkRes = store.get('jkRes', 'sharp') === 'dot' ? 'dot' : 'sharp';   // the cover's resolution: sharp (like MY PHOTO) or coarse dots
+function setJkRes(v, announce){
+  jkRes = v; if(announce){ store.set('jkRes', v); flash(v === 'dot' ? 'COVER ART  DOTS' : 'COVER ART  SHARP', 900); }
+  document.querySelectorAll('#jkResChips .chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.res === v));
+}
+document.querySelectorAll('#jkResChips .chip').forEach(b => b.addEventListener('click', () => setJkRes(b.dataset.res, true)));
+setJkRes(jkRes, false);
 var jkSee = store.get('jkSee', true) !== false;                // the bars see-through over the cover
 function setJkSee(v, announce){
   jkSee = v; if(announce){ store.set('jkSee', v); flash(v ? 'SEE-THROUGH  ON' : 'SEE-THROUGH  OFF', 900); }
@@ -3355,7 +3367,7 @@ var petName = String(store.get('petName', '') || '').slice(0, 10);
 /* ---------------- このタブを最初の設定に戻す: each settings tab gets a reset (two taps). Songs, playlists, photos, radio presets,
    birthdays, the bond and the records are kept; only that tab's settings go back to how they came. ---------------- */
 const RESET_KEYS = {
-  look: ['skin2', 'order', 'dcolor', 'panel', 'spec', 'illum', 'ring', 'pulse', 'statPos', 'jacket', 'jkSee', 'keys'],
+  look: ['skin2', 'order', 'dcolor', 'panel', 'spec', 'illum', 'ring', 'pulse', 'statPos', 'jacket', 'jkSee', 'jkRes', 'keys'],
   chara: ['pet', 'costume', 'wxwear', 'petName', 'ride', 'duo'],
   sound: ['eq', 'xfade', 'norm2', 'boost', 'beep2', 'beepVol', 'autoResume', 'autoStart', 'svc', 'loud'],
   night: ['clock12', 'chime', 'eco2', 'battAuto', 'alarmDim', 'alarmSrc', 'sleepSt', 'alarmSt'],
@@ -4478,7 +4490,7 @@ $('#bkFile').addEventListener('change', async e => {
 });
 
 /* ---------------- a new version is out ---------------- */
-const APP_VER = '20261130200702';                                 // stamped by build.ps1
+const APP_VER = '20261130200758';                                 // stamped by build.ps1
 const updBar = document.createElement('div'); updBar.id = 'updBar'; updBar.hidden = true;
 updBar.innerHTML = '新しいバージョンがあります <button id="updBtn">更新する</button><button id="updLater" aria-label="あとで">×</button>';
 document.body.appendChild(updBar);
