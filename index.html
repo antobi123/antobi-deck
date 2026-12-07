@@ -895,7 +895,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
           <button class="chip" data-boot="1">ON</button>
           <button class="chip" data-boot="0">OFF</button>
         </div>
-        <p class="rnote">アプリを開いたとき、蛍光管が温まって「ANTOBi」が光り、スペアナが走る起動演出（約3秒）。はじめから ON。画面をタップすると飛ばせます。ON を押すとその場でもう一度見られます。</p>
+        <p class="rnote">アプリを開いたとき、蛍光管が温まって「ANTOBi」が光り、スペアナが走る起動演出（約3秒）。はじめから ON。画面をタップすると飛ばせます。ON を押すとその場でもう一度見られます。季節の衣装が ON なら、クリスマス・お正月・桜・夏・ハロウィンの時期はあいさつ（MERRY CHRISTMAS など）とキーの光り方がその季節の色になります。</p>
       </section>
       <section data-tab="night">
         <h3>時計の表示</h3>
@@ -1102,6 +1102,11 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
         <p class="rnote">ラジオを聴いた時間から計算した目安です（128kbps として計算。1時間でおよそ 58MB、局によって多少変わります）。「うち電波」は Android でモバイル回線（ギガ）を使っていた分です。日付・月が変わると 0 から数え直します。</p>
       </section>
       <section data-tab="app">
+        <h3>画面を画像で送る</h3>
+        <div class="row"><button class="pbtn pri" id="shotBtn">いまのデッキを画像にして送る</button></div>
+        <p class="rnote" id="shotMsg">パネル・ボタン・キー照明の色、いまのディスプレイ（スペアナやジャケット）、聴いている曲名を1枚の画像（縦長 1080×1350）にして、スマホの共有メニューを開きます。インスタ・LINE などを選んでね。共有メニューが使えないときは画像として保存します。送られるのは画像だけで、曲そのものは送られません。</p>
+      </section>
+      <section data-tab="app">
         <h3>友達に教える</h3>
         <div class="row"><button class="pbtn pri" id="shareBtn">友達に教える（LINE など）</button></div>
         <div class="sharebox"><code id="shareUrl">https://antobi123.github.io/antobi-deck/</code><button class="pbtn" id="shareCopy">URLをコピー</button></div>
@@ -1151,7 +1156,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
             <dt>サウンド</dt><dd>イコライザー・クロスフェード・音量をそろえる・ブースト・操作音・自動で再開</dd>
             <dt>時計・電池</dt><dd>時計の表示（24時間／12時間）・時報・省電力モード・電池が少ないときの自動省電力・おやすみモード・目覚まし（それぞれ流すラジオ局も選べる）</dd>
             <dt>明るさ・演出</dt><dd>夜のディマー・オープニング演出</dd>
-            <dt>その他</dt><dd>デッキの名前・名前のまわりの枠・型番・今日の音楽・ラジオの通信量・友達に教える・設定のバックアップ・更新のお知らせ</dd>
+            <dt>その他</dt><dd>デッキの名前・名前のまわりの枠・型番・今日の音楽・ラジオの通信量・画面を画像で送る・友達に教える・設定のバックアップ・更新のお知らせ</dd>
             <dt>使い方</dt><dd>このページ。開くと最初に左端の「ホーム画面に追加」が出ます。そこにアプリとして使う手順（インストール）、「はじめに」に「はじめての案内をもう一度見る」</dd>
           </dl>
         </div>
@@ -1304,6 +1309,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
             <dt>型番</dt><dd>デッキ左上と、オープニング演出に出る型番（はじめは ATB-900MJ）を変えられます。英大文字・数字・「-」「.」「/」で10文字まで。「元に戻す」で ATB-900MJ に戻ります</dd>
             <dt>名前のまわりの枠</dt><dd>上のまん中の名前を銀色の楕円の枠で囲むかどうか。はじめは「楕円の枠で囲む」。「枠なし」にするとメッキの文字だけが浮かびます</dd>
             <dt>デッキの名前</dt><dd>上のまん中の銀色のエンブレムと、オープニング演出に出る名前を変えられます（10文字まで。はじめは ANTOBi）。「元に戻す」で ANTOBi に戻ります</dd>
+            <dt>画面を画像で送る</dt><dd>「いまのデッキを画像にして送る」で、パネル・ボタン・キー照明の色、いまのディスプレイ（スペアナやジャケット）、聴いている曲名を1枚の縦長画像（1080×1350、インスタの投稿サイズ）にして、スマホの共有メニューを開きます。インスタ・LINE などを選んで送れます。共有メニューが使えないときは画像として保存します。送られるのは画像だけです</dd>
             <dt>友達に教える</dt><dd>「友達に教える」でスマホの共有メニューが開き、LINE やメールでアプリのURLを送れます。「URLをコピー」で貼り付け用にも。送られるのはURLだけです</dd>
             <dt>メモ</dt><dd>入れた曲はこの端末の中だけで再生され、どこにも送信されません</dd>
             <dt>新しいバージョン</dt><dd>アプリが更新されると、画面の上に「新しいバージョンがあります」と出ます。「更新する」を押すと最新版になり、聴いていた曲（止まった所から）やラジオの局がそのまま続けて流れます。スマホによっては音を出す前にタップが必要で、そのときは1段目に「画面をタップすると続きから再生」と出ます</dd>
@@ -1329,7 +1335,7 @@ ol.steps{margin:6px 0 0; padding-left:20px; font-size:13px; line-height:1.8; col
           <h3>明るさ・演出（⚙「明るさ・演出」）</h3>
           <dl class="help">
             <dt>夜のディマー</dt><dd>はじめは OFF。AUTO にすると日没〜日の出の間、ディスプレイとキー照明が少し暗くなります（車のライト連動の減光のように）。「いつも暗め」「OFF」も選べます。キー照明を ILLUMI の AUTO にしておくと、夜は赤い光が暗めに灯って、さらに目にやさしくなります。日没・日の出の時刻は季節に合わせて変わります</dd>
-            <dt>オープニング演出</dt><dd>はじめから ON。アプリを開いたときに起動演出（約3秒）が出ます。出てくる名前と型番は ⚙「その他」の「デッキの名前」「型番」で変えられます。タップで飛ばせます。ON を押すと、その場でもう一度見られます。画面の演出に合わせて、キーが左から順に光り、キー下の線が伸び、左右の楕円のリングが光って、最後に2回フラッシュします</dd>
+            <dt>オープニング演出</dt><dd>はじめから ON。アプリを開いたときに起動演出（約3秒）が出ます。出てくる名前と型番は ⚙「その他」の「デッキの名前」「型番」で変えられます。タップで飛ばせます。ON を押すと、その場でもう一度見られます。画面の演出に合わせて、キーが左から順に光り、キー下の線が伸び、左右の楕円のリングが光って、最後に2回フラッシュします<br><small>季節のオープニング：⚙「キャラ」の季節の衣装が ON のとき、衣装と同じ期間は WELCOME の代わりに季節のあいさつが出て、キーが季節の色で順に光ります（クリスマスは MERRY CHRISTMAS と赤・緑・白、お正月は HAPPY NEW YEAR と赤・金・白、桜の季節は SAKURA SEASON とピンク・白、夏は HELLO SUMMER と水色・黄・緑、ハロウィンは HAPPY HALLOWEEN とオレンジ・紫・緑。誕生日・記念日はピンク・黄・水色）。先に見たいときはアドレスの最後に ?costume=santa などを付けて開きます</small></dd>
           </dl>
         </div>
         <div class="hpage" data-h="lock" hidden>
@@ -3555,13 +3561,26 @@ function illumAutoStep(){
 }
 
 /* ---------------- OP演出 for the keys: while the tubes warm up, the keys light one after another, the light bars fill, the rings glow, then two flashes ---------------- */
+/* 季節のオープニング: while the season's costume is on (or on a birthday), the greeting and the keys' colours follow the season */
+const OP_SEASON = {
+  santa: { msg: 'MERRY CHRISTMAS', cols: ['#ff4444', '#3dff72', '#fff1c2'] },
+  newyear: { msg: 'HAPPY NEW YEAR', cols: ['#ff4a4a', '#ffd35e', '#ffffff'] },
+  sakura: { msg: 'SAKURA SEASON', cols: ['#ffb3d1', '#ffffff', '#ff7aae'] },
+  summer: { msg: 'HELLO SUMMER', cols: ['#3ff0ff', '#ffe14d', '#52ff9e'] },
+  halloween: { msg: 'HAPPY HALLOWEEN', cols: ['#ff8a1f', '#b65cff', '#8dff4d'] },
+  party: { msg: '', cols: ['#ff6ad5', '#ffd84d', '#5ad7ff'] }
+};
+function opSeason(){ try{ return OP_SEASON[costumeNow()] || null; }catch(e){ return null; } }
 function opKeys(){
   const keys = [...document.querySelectorAll('.deck .k, .deck .bar, .deck .rk')].sort((a, b) => a.getBoundingClientRect().left - b.getBoundingClientRect().left);
-  root.classList.add('opkeys');
-  keys.forEach((k, i) => setTimeout(() => k.classList.add('oplit'), 150 + i*1500/keys.length));
+  root.classList.add('opkeys'); const se = opSeason();
+  keys.forEach((k, i) => {
+    if(se){ const col = se.cols[i % se.cols.length]; k.style.setProperty('--illum', col); k.style.setProperty('--illumglow', col + '99'); }
+    setTimeout(() => k.classList.add('oplit'), 150 + i*1500/keys.length);
+  });
   setTimeout(() => root.classList.add('opflash'), 2100); setTimeout(() => root.classList.remove('opflash'), 2300);
   setTimeout(() => root.classList.add('opflash'), 2450); setTimeout(() => root.classList.remove('opflash'), 2650);
-  setTimeout(() => { keys.forEach(k => k.classList.remove('oplit')); root.classList.remove('opkeys'); }, 3200);
+  setTimeout(() => { keys.forEach(k => { k.classList.remove('oplit'); k.style.removeProperty('--illum'); k.style.removeProperty('--illumglow'); }); root.classList.remove('opkeys'); }, 3200);
 }
 
 /* ---------------- 拍に合わせて光る: the light bars, the oval rings and the long keys swell with each beat ----------------
@@ -4569,6 +4588,90 @@ $('#shareBtn').addEventListener('click', () => {
 });
 $('#shareCopy').addEventListener('click', copyShare);
 
+/* ---------------- アプリ: 画面を画像で送る — the deck redrawn as a 1080 x 1350 picture card (panel, keys, light, the live display, the song) ---------------- */
+function shotStops(css){                                   // "linear-gradient(rgb() 0%, …)" -> [[colour, 0..1]]
+  const out = [], re = /(rgba?\([^)]+\)|#[0-9a-f]{3,8})\s*([\d.]+%)?/gi; let m;
+  while((m = re.exec(css || ''))) out.push([m[1], m[2] ? parseFloat(m[2])/100 : null]);
+  out.forEach((s, i) => { if(s[1] == null) s[1] = out.length > 1 ? i/(out.length - 1) : 0; });
+  return out.length ? out : [['#45464c', 0], ['#1c1d21', .4], ['#09090b', 1]];
+}
+function shotGrad(x, y, h, stops){ const gr = x.createLinearGradient(0, y, 0, y + h); stops.forEach(([c, p]) => gr.addColorStop(Math.min(1, Math.max(0, p)), c)); return gr; }
+function shotBox(x, X, Y, W, H, R){ x.beginPath(); if(x.roundRect) x.roundRect(X, Y, W, H, R); else x.rect(X, Y, W, H); }
+function shotFit(x, text, maxW, size, min, weight, family){
+  let s = size; x.font = weight + ' ' + s + 'px ' + family;
+  while(x.measureText(text).width > maxW && s > min){ s -= 2; x.font = weight + ' ' + s + 'px ' + family; }
+  if(x.measureText(text).width <= maxW) return text;
+  let t = text; while(t.length > 1 && x.measureText(t + '…').width > maxW) t = t.slice(0, -1);
+  return t + '…';
+}
+function makeShot(){
+  const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d');
+  const rs = getComputedStyle(root), v = n => rs.getPropertyValue(n).trim();
+  const ill = v('--illum') || '#3fd0ff', vfd = getComputedStyle(marq).color || '#7ff7e6', vfdFont = getComputedStyle(marq).fontFamily || 'monospace';
+  const ui = 'system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif';
+  // the night behind, with a haze of the key light
+  let gr = x.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, '#15161c'); gr.addColorStop(1, '#030304'); x.fillStyle = gr; x.fillRect(0, 0, W, H);
+  x.save(); x.globalAlpha = .22; gr = x.createRadialGradient(W/2, 470, 40, W/2, 470, 620); gr.addColorStop(0, ill); gr.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = gr; x.fillRect(0, 0, W, H); x.restore();
+  // the deck body in the panel colour
+  const DX = 50, DY = 170, DW = 980, DH = 600;
+  x.save(); x.shadowColor = 'rgba(0,0,0,.7)'; x.shadowBlur = 50; x.shadowOffsetY = 20;
+  shotBox(x, DX, DY, DW, DH, 48); x.fillStyle = shotGrad(x, DY, DH, [[v('--p1') || '#dedfe3', 0], [v('--p2') || '#b8bac0', .3], [v('--p3') || '#9b9da4', .6], [v('--p5') || '#7a7c83', 1]]); x.fill(); x.restore();
+  shotBox(x, DX + 1.5, DY + 1.5, DW - 3, DH - 3, 47); x.strokeStyle = 'rgba(255,255,255,.45)'; x.lineWidth = 3; x.stroke();
+  // the lit bars and the name in chrome
+  [[DX + 70, '▲ DISC LOAD'], [DX + DW - 70 - 300, 'SETUP ⚙']].forEach(([bx, label]) => {
+    shotBox(x, bx, DY + 26, 300, 46, [22, 22, 11, 11]); x.fillStyle = shotGrad(x, DY + 26, 46, [['rgba(22,30,52,.97)', 0], ['rgba(4,8,20,.97)', 1]]); x.fill();
+    x.lineWidth = 2; x.strokeStyle = ill; x.stroke();
+    x.save(); x.fillStyle = ill; x.shadowColor = ill; x.shadowBlur = 14; x.font = '700 19px ' + ui; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(label, bx + 150, DY + 50); x.restore();
+  });
+  x.save(); x.font = '900 30px ' + ui; x.textAlign = 'center'; x.textBaseline = 'middle';
+  gr = x.createLinearGradient(0, DY + 32, 0, DY + 68); [['#ffffff', 0], ['#dfe2e8', .34], ['#7a7f89', .5], ['#3e424a', .56], ['#b8bcc5', .74], ['#f6f7f9', 1]].forEach(([cc, p]) => gr.addColorStop(p, cc));
+  x.shadowColor = 'rgba(0,0,0,.7)'; x.shadowBlur = 3; x.shadowOffsetY = 2; x.fillStyle = gr; x.fillText((brand || 'ANTOBi').split('').join(' '), W/2, DY + 50); x.restore();
+  // the display
+  const BX = DX + 50, BY = DY + 96, BW = DW - 100, BH = 380;
+  shotBox(x, BX, BY, BW, BH, 26); x.fillStyle = '#050607'; x.fill();
+  shotBox(x, BX + 14, BY + 14, BW - 28, BH - 28, 16); x.fillStyle = '#020807'; x.fill();
+  x.save(); x.fillStyle = vfd; x.shadowColor = vfd; x.shadowBlur = 12; x.textBaseline = 'middle';
+  x.font = '700 30px ' + vfdFont; x.fillText($('#srcl').textContent || 'DISC', BX + 34, BY + 46);
+  x.textAlign = 'right'; x.fillText($('#time').textContent || '', BX + BW - 34, BY + 46); x.textAlign = 'left';
+  x.fillText(shotFit(x, marq.textContent || '', BW - 320, 30, 20, 700, vfdFont), BX + 140, BY + 46); x.restore();
+  const vh = BH - 110, vw = Math.min(BW - 60, vh*cv.width/cv.height), vx = BX + (BW - vw)/2, vy = BY + 80;
+  try{ x.drawImage(cv, vx, vy, vw, vh); x.save(); x.globalCompositeOperation = 'screen'; x.globalAlpha = .85; x.drawImage(glowEl, vx, vy, vw, vh); x.restore(); }catch(e){}
+  // the six keys in the key colour, lit by the key light
+  const kst = shotStops(getComputedStyle($('#dispBtn')).backgroundImage), kw = 118, kgap = 18, kx0 = (W - (6*kw + 5*kgap))/2, ky = DY + DH - 92;
+  for(let i = 0; i < 6; i++){
+    const kx = kx0 + i*(kw + kgap); x.save(); x.shadowColor = 'rgba(0,0,0,.55)'; x.shadowOffsetY = 4; x.shadowBlur = 6;
+    shotBox(x, kx, ky, kw, 48, 9); x.fillStyle = shotGrad(x, ky, 48, kst); x.fill(); x.restore();
+    shotBox(x, kx, ky, kw, 48, 9); x.strokeStyle = '#000'; x.lineWidth = 1.5; x.stroke();
+    x.save(); x.fillStyle = ill; x.shadowColor = ill; x.shadowBlur = 12; x.font = '700 22px ' + ui; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(String(i + 1), kx + kw/2, ky + 25); x.restore();
+  }
+  x.save(); x.fillStyle = v('--ltext') || '#1e1f24'; x.font = 'italic 700 20px Georgia, serif'; x.fillText($('.deck .model').textContent || 'ATB-900MJ', DX + 70, DY + 92); x.restore();
+  // the song
+  const playing = isActive() && !/INSERT DISC|NO DISC/.test(titleText);
+  x.textAlign = 'center';
+  x.fillStyle = 'rgba(255,255,255,.55)'; x.font = '700 24px ' + ui; x.fillText(playing ? '♪  NOW PLAYING' : '90年代のカーステみたいな音楽プレーヤー', W/2, 880);
+  if(playing){ x.save(); x.fillStyle = '#fff'; x.shadowColor = ill; x.shadowBlur = 18; const t = shotFit(x, titleText, W - 140, 46, 28, 800, ui); x.fillText(t, W/2, 945); x.restore(); }
+  const d = new Date(), p2 = n => String(n).padStart(2, '0'); x.fillStyle = 'rgba(255,255,255,.4)'; x.font = '500 22px ' + ui;
+  x.fillText(d.getFullYear() + '.' + p2(d.getMonth() + 1) + '.' + p2(d.getDate()) + '  ' + p2(d.getHours()) + ':' + p2(d.getMinutes()), W/2, playing ? 992 : 930);
+  // the footer
+  x.save(); x.fillStyle = '#fff'; x.shadowColor = ill; x.shadowBlur = 16; x.font = '900 44px ' + ui; x.fillText('ANTOBi Deck', W/2, 1210); x.restore();
+  x.fillStyle = 'rgba(255,255,255,.6)'; x.font = '500 24px ' + ui; x.fillText(SHARE_URL.replace(/^https:\/\//, '').replace(/\/$/, ''), W/2, 1258);
+  return c;
+}
+$('#shotBtn').addEventListener('click', async () => {
+  const msg = $('#shotMsg'), c = makeShot();
+  const blob = await new Promise(r => c.toBlob(r, 'image/png')); if(!blob) return;
+  const d = new Date(), p2 = n => String(n).padStart(2, '0');
+  const name = 'antobi-deck-' + d.getFullYear() + p2(d.getMonth() + 1) + p2(d.getDate()) + '-' + p2(d.getHours()) + p2(d.getMinutes()) + '.png';
+  const file = new File([blob], name, { type: 'image/png' });
+  if(navigator.canShare && navigator.canShare({ files: [file] })){
+    try{ await navigator.share({ files: [file], text: '#ANTOBiDeck ' + SHARE_URL }); flash('PHOTO  SENT', 900); return; }
+    catch(e){ if(e && e.name === 'AbortError') return; }
+  }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  msg.textContent = '画像を保存しました（' + name + '）。写真やダウンロードから送ってね。'; flash('PHOTO  SAVED', 900);
+});
+
 /* ---------------- アプリ: settings backup ---------------- */
 $('#bkExport').addEventListener('click', () => {
   const data = { app: 'ANTOBi Deck', v: 1, at: new Date().toISOString(), settings: {} };
@@ -4590,7 +4693,7 @@ $('#bkFile').addEventListener('change', async e => {
 });
 
 /* ---------------- a new version is out ---------------- */
-const APP_VER = '20261130223900';                                 // stamped by build.ps1
+const APP_VER = '20261207131541';                                 // stamped by build.ps1
 const updBar = document.createElement('div'); updBar.id = 'updBar'; updBar.hidden = true;
 updBar.innerHTML = '新しいバージョンがあります <button id="updBtn">更新する</button><button id="updLater" aria-label="あとで">×</button>';
 document.body.appendChild(updBar);
@@ -5177,7 +5280,7 @@ function setBoot(v, announce){
 }
 document.querySelectorAll('#bootChips .chip').forEach(b => b.addEventListener('click', () => setBoot(b.dataset.boot === '1', true)));
 setBoot(bootOn, false);
-if(bootOn) setTimeout(() => flash('WELCOME', 1800), 600);
+if(bootOn) setTimeout(() => flash((opSeason() || {}).msg || 'WELCOME', 1800), 600);
 if(bootOn) setTimeout(opKeys, 60);
 
 /* ---------------- night dimmer: like a car's display dimming with the headlights, from sunset to sunrise ---------------- */
